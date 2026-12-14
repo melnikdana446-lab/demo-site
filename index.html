@@ -76,6 +76,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -1751,6 +1752,57 @@ button, input, select, textarea {
   .admin-form-grid { grid-template-columns: 1fr; }
   .admin-form-grid .full { grid-column: span 1; }
 }
+  
+
+/* Responsive refinement: fluid layout across phones, tablets and wide screens */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { width: 100%; min-width: 320px; }
+body { overflow-x: clip; }
+.container { width: min(100% -  clamp(28px, 5vw, 80px), 1440px); max-width: 1440px; padding-left: 0; padding-right: 0; }
+img, video, iframe { max-width: 100%; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+.hero-grid, .booking-wrap, .contacts-grid, .footer-grid, .bento-grid { min-width: 0; }
+.hero-grid > *, .booking-wrap > *, .contacts-grid > *, .footer-grid > *, .bento-grid > * { min-width: 0; }
+section { width: 100%; }
+
+@media (min-width: 1441px) {
+  .container { width: min(92vw, 1560px); }
+  .hero-title { font-size: clamp(48px, 4.5vw, 76px); }
+}
+@media (max-width: 1024px) {
+  .container { width: calc(100% - 48px); }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-visual { width: 100%; max-width: 680px; margin-inline: auto; }
+  .services-grid, .doctors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .header-inner { gap: 16px; }
+}
+@media (max-width: 680px) {
+  .container { width: calc(100% - 32px); }
+  html { scroll-padding-top: 76px; }
+  .top-bar { font-size: 11px; }
+  .header-inner { min-height: 68px; }
+  .logo { min-width: 0; }
+  .hero { padding-top: 44px; padding-bottom: 48px; }
+  .hero-title { font-size: clamp(34px, 9vw, 48px); line-height: 1.08; overflow-wrap: anywhere; }
+  .hero-desc { font-size: 15px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+  .services-grid, .doctors-grid, .reviews-grid, .gallery-grid { grid-template-columns: minmax(0, 1fr); }
+  .stats-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .stat-item { min-width: 0; }
+  .section { padding-block: 58px; }
+  .section-title { font-size: clamp(28px, 7vw, 38px); }
+  .card, .service-card, .doctor-card { min-width: 0; }
+  .booking-card { padding: 20px 16px; }
+  input, select, textarea { max-width: 100%; }
+  .modal { width: calc(100% - 24px); max-width: calc(100% - 24px); }
+  .modal-xl { max-height: 88dvh; overflow-y: auto; }
+  .footer-grid { gap: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
   </style>
 
   <!-- Schema.org JSON-LD -->
@@ -1895,9 +1947,9 @@ button, input, select, textarea {
 
           <div class="hero-trust reveal delay-4">
             <div class="trust-avatars">
-              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Пациент">
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Пациент">
-              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="Пациент">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Пациент" fetchpriority="high">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Пациент" loading="lazy" decoding="async">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="Пациент" loading="lazy" decoding="async">
               <div class="avatar-more">8K+</div>
             </div>
             <div class="trust-text">
@@ -1909,7 +1961,7 @@ button, input, select, textarea {
 
         <div class="hero-visual reveal delay-2">
           <div class="hero-image-card">
-            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Стоматология ALMAZ DENTAL Бишкек">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Стоматология ALMAZ DENTAL Бишкек" loading="lazy" decoding="async">
             <div class="hero-image-overlay"></div>
           </div>
 
@@ -2379,7 +2431,7 @@ const DEFAULT_DATA = {
   services: [
     {
       id: 'braces',
-      icon: '🦷',
+      icon: '',
       category: 'ortho',
       duration: '40–60 мин',
       price: 'от 45 000 сом',
@@ -2392,7 +2444,7 @@ const DEFAULT_DATA = {
     },
     {
       id: 'implant',
-      icon: '🔩',
+      icon: '',
       category: 'surgery',
       duration: '30–90 мин',
       price: 'от 35 000 сом',
@@ -2405,7 +2457,7 @@ const DEFAULT_DATA = {
     },
     {
       id: 'therapy',
-      icon: '🛡️',
+      icon: '️',
       category: 'therapy',
       duration: '30–60 мин',
       price: 'от 1 500 сом',
@@ -2418,7 +2470,7 @@ const DEFAULT_DATA = {
     },
     {
       id: 'whitening',
-      icon: '✨',
+      icon: '',
       category: 'esthetic',
       duration: '45–60 мин',
       price: 'от 12 000 сом',
@@ -2431,7 +2483,7 @@ const DEFAULT_DATA = {
     },
     {
       id: 'prosthetics',
-      icon: '👑',
+      icon: '',
       category: 'esthetic',
       duration: '40–60 мин',
       price: 'от 18 000 сом',
@@ -2444,7 +2496,7 @@ const DEFAULT_DATA = {
     },
     {
       id: 'removal',
-      icon: '🩺',
+      icon: '',
       category: 'surgery',
       duration: '20–45 мин',
       price: 'от 3 500 сом',
@@ -2457,7 +2509,7 @@ const DEFAULT_DATA = {
     },
     {
       id: 'kids',
-      icon: '🧸',
+      icon: '',
       category: 'kids',
       duration: '20–40 мин',
       price: 'от 1 200 сом',
@@ -2927,7 +2979,7 @@ function renderServices() {
       <article class="service-card reveal visible" style="transition-delay:${(idx % 3) * 0.08}s">
         <div>
           <div class="service-top">
-            <div class="service-icon">${s.icon || '🦷'}</div>
+            <div class="service-icon">${s.icon || ''}</div>
             <span class="service-duration">${s.duration || '30–60 мин'}</span>
           </div>
           <h3>${title}</h3>
@@ -3130,11 +3182,11 @@ window.openLightbox = function(galleryId) {
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
       <div style="position:relative">
         <span class="ba-label ba-label-before">До / Мурун</span>
-        <img src="${item.before}" alt="До">
+        <img src="${item.before}" alt="До" loading="lazy" decoding="async">
       </div>
       <div style="position:relative">
         <span class="ba-label ba-label-after">После / Кийин</span>
-        <img src="${item.after}" alt="После">
+        <img src="${item.after}" alt="После" loading="lazy" decoding="async">
       </div>
     </div>
   `;
@@ -3150,7 +3202,7 @@ window.openDoctorModal = function(doctorId) {
   const body = document.getElementById('doctorModalBody');
   body.innerHTML = `
     <div class="doc-modal-grid">
-      <img src="${doc.photo}" alt="${doc.name}">
+      <img src="${doc.photo}" alt="${doc.name}" loading="lazy" decoding="async">
       <div class="doc-modal-info">
         <h3>${doc.name}</h3>
         <div class="spec">${spec}</div>
@@ -3476,7 +3528,7 @@ window.addService = () => {
   if (!title || !price) return showToast('Заполните название и цену');
   state.services.push({
     id: 's_' + Date.now(),
-    icon: document.getElementById('asIcon').value.trim() || '🦷',
+    icon: document.getElementById('asIcon').value.trim() || '',
     category: 'therapy',
     duration: document.getElementById('asDuration').value.trim() || '30–60 мин',
     price,
