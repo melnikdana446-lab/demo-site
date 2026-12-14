@@ -1,0 +1,3751 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALMAZ DENTAL — Премиальная стоматология и ортодонтия в Бишкеке | Брекеты, Имплантация</title>
+  <meta name="description" content="Стоматология ALMAZ DENTAL в Бишкеке: ортодонт со стажем 8+ лет, 8000+ довольных пациентов, надежные брекет-системы, имплантация, лечение и отбеливание зубов. Запись в WhatsApp +996 707 433 226.">
+  <meta name="keywords" content="стоматология Бишкек, ортодонт Бишкек, брекеты Бишкек, имплантация зубов, отбеливание зубов, стоматолог Алмаз, almaz_stomatolog">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="ALMAZ DENTAL — Стоматология и Ортодонтия в Бишкеке">
+  <meta property="og:description" content="Ортодонт с 8-летним стажем. 8000+ счастливых улыбок. Надежные брекет-системы и все виды стоматологических услуг.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <style>
+/* ==========================================================================
+   ALMAZ DENTAL — Premium Medical Design System
+   ========================================================================== */
+
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f4f8f9;
+  --bg-tint: #eef7f6;
+  --surface: #ffffff;
+  --navy: #0b1f2a;
+  --navy-soft: #173544;
+  --text: #1e2f38;
+  --muted: #5c727f;
+  --teal: #0d9488;
+  --teal-dark: #0a756c;
+  --teal-light: #e6f7f5;
+  --gold: #c9a24b;
+  --gold-light: #fbf4e4;
+  --blue: #0284c7;
+  --border: #e2ecef;
+  --whatsapp: #25d366;
+  --danger: #dc2626;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --shadow-sm: 0 4px 16px rgba(11, 31, 42, 0.05);
+  --shadow-md: 0 12px 32px rgba(11, 31, 42, 0.08);
+  --shadow-lg: 0 24px 60px rgba(11, 31, 42, 0.14);
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Ambient Background */
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+}
+.ambient-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.35;
+}
+.blob-1 {
+  width: 520px;
+  height: 520px;
+  background: #99f6e4;
+  top: -140px;
+  right: -100px;
+}
+.blob-2 {
+  width: 420px;
+  height: 420px;
+  background: #fde68a;
+  bottom: 10%;
+  left: -140px;
+  opacity: 0.22;
+}
+
+/* Top Bar */
+.top-bar {
+  background: var(--navy);
+  color: #cbd9e2;
+  font-size: 12.5px;
+  padding: 8px 0;
+  position: relative;
+  z-index: 1001;
+}
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2dd4bf;
+  box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.7);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.7); }
+  70% { box-shadow: 0 0 0 8px rgba(45, 212, 191, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+}
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.top-link {
+  color: #fff;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: var(--transition);
+}
+.top-link:hover { color: #5eead4; }
+.divider { opacity: 0.3; }
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(226, 236, 239, 0.8);
+  transition: var(--transition);
+}
+.header.scrolled {
+  box-shadow: var(--shadow-sm);
+  background: rgba(255, 255, 255, 0.96);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--teal), #14b8a6);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 16px rgba(13, 148, 136, 0.3);
+}
+.logo-mark svg { width: 26px; height: 26px; }
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.logo-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  color: var(--navy);
+}
+.logo-title strong { font-weight: 800; color: var(--teal); }
+.logo-sub {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.3px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+.nav-link {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--navy-soft);
+  position: relative;
+  padding: 6px 0;
+  transition: var(--transition);
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--teal);
+  transition: width 0.25s ease;
+  border-radius: 2px;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--teal);
+}
+.nav-link:hover::after, .nav-link.active::after {
+  width: 100%;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px;
+}
+.lang-btn {
+  border: none;
+  background: transparent;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.lang-btn.active {
+  background: var(--navy);
+  color: #fff;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14.5px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.btn:active { transform: scale(0.97); }
+.btn-sm { padding: 9px 18px; font-size: 13.5px; }
+.btn-lg { padding: 15px 28px; font-size: 15.5px; }
+.w-full { width: 100%; }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--teal), #0f766e);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(13, 148, 136, 0.28);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(13, 148, 136, 0.38);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--navy);
+  border-color: var(--border);
+}
+.btn-outline:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+  background: var(--teal-light);
+  transform: translateY(-1px);
+}
+
+.btn-light {
+  background: #fff;
+  color: var(--teal-dark);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.btn-light:hover {
+  transform: translateY(-2px);
+  background: #f0fdfa;
+}
+
+.btn-whatsapp {
+  background: var(--whatsapp);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+}
+.btn-whatsapp:hover {
+  background: #1ebe5b;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: #fee2e2;
+  color: var(--danger);
+  border-color: #fecaca;
+}
+.btn-danger:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+/* Burger & Mobile Drawer */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+  padding: 0 10px;
+}
+.burger span {
+  height: 2px;
+  width: 100%;
+  background: var(--navy);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+.mobile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 31, 42, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 1002;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.mobile-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: -320px;
+  width: 300px;
+  height: 100vh;
+  background: #fff;
+  z-index: 1003;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: right 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: -10px 0 40px rgba(0,0,0,0.15);
+}
+.mobile-drawer.open { right: 0; }
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.drawer-close {
+  border: none;
+  background: var(--bg-soft);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+}
+.drawer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 20px 0;
+  flex: 1;
+}
+.drawer-link {
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: var(--navy);
+  transition: var(--transition);
+}
+.drawer-link:hover {
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  padding-left: 18px;
+}
+.drawer-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Hero Section */
+.hero {
+  padding: 56px 0 40px;
+  position: relative;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 48px;
+  align-items: center;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  border: 1px solid rgba(13, 148, 136, 0.18);
+}
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.3rem, 4.4vw, 3.75rem);
+  line-height: 1.08;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+}
+.text-gradient {
+  display: block;
+  background: linear-gradient(135deg, var(--teal) 0%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-desc {
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 540px;
+  margin-bottom: 28px;
+}
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.trust-avatars {
+  display: flex;
+  align-items: center;
+}
+.trust-avatars img, .avatar-more {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  object-fit: cover;
+  margin-left: -10px;
+  box-shadow: var(--shadow-sm);
+}
+.trust-avatars img:first-child { margin-left: 0; }
+.avatar-more {
+  background: var(--navy);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.stars { color: #f59e0b; font-size: 15px; letter-spacing: 1px; }
+.stars span { color: var(--navy); font-weight: 700; margin-left: 6px; }
+.trust-text p { font-size: 13px; color: var(--muted); }
+
+/* Hero Visual */
+.hero-visual {
+  position: relative;
+}
+.hero-image-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 4 / 4.3;
+  background: var(--bg-soft);
+}
+.hero-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+.hero-image-card:hover img { transform: scale(1.04); }
+.hero-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(11, 31, 42, 0.45) 100%);
+}
+
+.floating-card {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  padding: 12px 16px;
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid rgba(255,255,255,0.8);
+  animation: float 5s ease-in-out infinite;
+}
+.fc-1 { top: 22px; left: -26px; }
+.fc-2 { bottom: 28px; right: -20px; animation-delay: 2s; }
+.fc-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+.fc-teal { background: var(--teal-light); color: var(--teal); }
+.fc-gold { background: var(--gold-light); color: #b48322; }
+.floating-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--navy);
+}
+.floating-card span {
+  font-size: 12px;
+  color: var(--muted);
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Stats Bar */
+.stats-bar {
+  margin-top: 48px;
+  background: var(--navy);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: 28px 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  box-shadow: var(--shadow-md);
+}
+.stat-item {
+  text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.12);
+}
+.stat-item:last-child { border-right: none; }
+.stat-num, .stat-plus {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #5eead4;
+}
+.stat-label {
+  display: block;
+  font-size: 13px;
+  color: #cbd9e2;
+  margin-top: 4px;
+}
+
+/* Sections Common */
+.section {
+  padding: 84px 0;
+}
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px;
+}
+.section-tag {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--teal);
+  background: var(--teal-light);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-subtitle {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+/* Bento Advantages */
+.advantages-section { background: var(--bg-soft); }
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.bento-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.bento-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(13, 148, 136, 0.35);
+}
+.bento-large {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #fff 60%, var(--teal-light) 100%);
+}
+.bento-wide {
+  grid-column: span 2;
+  display: flex;
+  align-items: center;
+}
+.bento-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--teal-light);
+  color: var(--teal);
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+}
+.bento-card h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.bento-card p {
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.bento-highlight {
+  display: inline-block;
+  margin-top: 18px;
+  background: var(--navy);
+  color: #5eead4;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 24px;
+}
+.service-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--transition);
+  position: relative;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--teal);
+}
+.service-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+.service-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: var(--teal-light);
+  color: var(--teal);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+.service-duration {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--bg-soft);
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+.service-card h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.service-features {
+  list-style: none;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.service-features li {
+  font-size: 13px;
+  color: var(--navy-soft);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.service-features li::before {
+  content: '✓';
+  color: var(--teal);
+  font-weight: 800;
+}
+.service-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  gap: 10px;
+}
+.service-price small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+.service-price strong {
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: var(--navy);
+}
+
+/* Promos */
+.promos-section { background: var(--bg-soft); }
+.promos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.promo-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: var(--transition);
+}
+.promo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+.promo-featured {
+  background: linear-gradient(135deg, var(--navy) 0%, #134e4a 100%);
+  color: #fff;
+  border-color: transparent;
+}
+.promo-featured p { color: #cbd9e2; }
+.promo-featured h3 { color: #fff; }
+.promo-badge {
+  align-self: flex-start;
+  background: #2dd4bf;
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+.promo-badge-gold { background: var(--gold); color: #fff; }
+.promo-badge-blue { background: var(--blue); color: #fff; }
+.promo-card h3 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+}
+.promo-card p { font-size: 14.5px; color: var(--muted); flex: 1; }
+.promo-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 6px 0;
+}
+.old-price {
+  text-decoration: line-through;
+  opacity: 0.65;
+  font-size: 14px;
+}
+.new-price {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--teal);
+}
+.promo-featured .new-price { color: #5eead4; }
+.promo-disclaimer {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* Doctors */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 24px;
+}
+.doctor-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.doctor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+.doctor-photo {
+  position: relative;
+  aspect-ratio: 4 / 4.2;
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+.doctor-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.doctor-card:hover .doctor-photo img { transform: scale(1.05); }
+.doctor-exp-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(11, 31, 42, 0.85);
+  backdrop-filter: blur(6px);
+  color: #5eead4;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+.doctor-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.doctor-body h3 {
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.doctor-spec {
+  color: var(--teal);
+  font-size: 13.5px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.doctor-edu {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 18px;
+  flex: 1;
+}
+.doctor-actions {
+  display: flex;
+  gap: 8px;
+}
+.doctor-actions .btn { flex: 1; padding: 10px 12px; font-size: 13px; }
+
+/* Gallery Before/After */
+.gallery-section { background: var(--bg-soft); }
+.gallery-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+.filter-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--navy-soft);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.filter-btn.active, .filter-btn:hover {
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 24px;
+}
+.gallery-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+.gallery-card:hover { box-shadow: var(--shadow-md); }
+
+.ba-slider {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  user-select: none;
+  cursor: ew-resize;
+}
+.ba-after, .ba-before {
+  position: absolute;
+  inset: 0;
+}
+.ba-after img, .ba-before img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.ba-before {
+  width: 50%;
+  overflow: hidden;
+  border-right: 2px solid #fff;
+}
+.ba-before img {
+  width: 100vw;
+  max-width: none;
+}
+.ba-label {
+  position: absolute;
+  top: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  z-index: 2;
+}
+.ba-label-before {
+  left: 12px;
+  background: rgba(11, 31, 42, 0.8);
+  color: #fff;
+}
+.ba-label-after {
+  right: 12px;
+  background: var(--teal);
+  color: #fff;
+}
+.ba-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  z-index: 3;
+}
+.gallery-info {
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.gallery-info h4 {
+  font-family: var(--font-display);
+  font-size: 16.5px;
+  color: var(--navy);
+}
+.gallery-info span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.zoom-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--navy);
+  padding: 7px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.zoom-btn:hover {
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
+}
+
+/* Reviews */
+.reviews-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: var(--bg-soft);
+  padding: 26px 34px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+.rating-big {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.rating-num {
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1;
+}
+.stars-lg { color: #f59e0b; font-size: 20px; letter-spacing: 2px; }
+.rating-bars {
+  flex: 1;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.bar {
+  flex: 1;
+  height: 8px;
+  background: #dbe7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.bar > div {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 999px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 22px;
+}
+.review-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: var(--transition);
+}
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.review-stars { color: #f59e0b; letter-spacing: 1px; }
+.demo-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+.review-text {
+  font-size: 14.5px;
+  color: var(--navy-soft);
+  flex: 1;
+}
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.review-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.review-author strong { display: block; font-size: 14px; color: var(--navy); }
+.review-author span { font-size: 12px; color: var(--muted); }
+
+/* Booking Section */
+.booking-section {
+  background: linear-gradient(180deg, var(--bg-soft) 0%, #fff 100%);
+}
+.booking-wrap {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: center;
+}
+.booking-info .section-title { text-align: left; }
+.booking-info p { color: var(--muted); margin-bottom: 24px; }
+.booking-perks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.perk-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  font-size: 14.5px;
+  color: var(--navy);
+}
+.perk-check {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.booking-contact-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 18px 22px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.booking-contact-box p { margin: 0; font-weight: 700; color: var(--navy); }
+
+.booking-card {
+  background: #fff;
+  border-radius: var(--radius-xl);
+  padding: 34px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: relative;
+}
+.form-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--navy);
+  font-size: 14.5px;
+  transition: var(--transition);
+  outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--teal);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.12);
+}
+.form-group.invalid input,
+.form-group.invalid select {
+  border-color: var(--danger);
+}
+.error-msg {
+  display: none;
+  font-size: 12px;
+  color: var(--danger);
+  font-weight: 600;
+}
+.form-group.invalid .error-msg { display: block; }
+.form-privacy {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* Contacts & Map */
+.contacts-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+.contact-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-item {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  box-shadow: var(--shadow-sm);
+}
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--teal-light);
+  color: var(--teal);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.contact-item h4 {
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.contact-item p, .accent-link {
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 14.5px;
+}
+.accent-link:hover { color: var(--teal); }
+
+.map-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  min-height: 390px;
+}
+.map-card iframe {
+  flex: 1;
+  min-height: 310px;
+}
+.map-actions {
+  padding: 14px 18px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+}
+
+/* Footer */
+.footer {
+  background: var(--navy);
+  color: #cbd9e2;
+  padding: 64px 0 28px;
+  margin-top: 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.footer-brand .logo-title { color: #fff; display: block; margin-bottom: 12px; font-size: 22px; }
+.footer-brand p { font-size: 14px; max-width: 280px; }
+.footer-links h4, .footer-admin h4 {
+  color: #fff;
+  font-family: var(--font-display);
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.footer-links a {
+  font-size: 14px;
+  transition: var(--transition);
+}
+.footer-links a:hover { color: #5eead4; padding-left: 4px; }
+.footer-admin p { font-size: 13px; margin-bottom: 12px; }
+.footer-admin .btn-outline {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255,255,255,0.25);
+}
+.footer-admin .btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  color: #5eead4;
+  border-color: #5eead4;
+}
+.footer-bottom {
+  padding-top: 22px;
+  text-align: center;
+  font-size: 13px;
+  color: #8fa6b5;
+}
+
+/* Floating WhatsApp */
+.floating-wa {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.45);
+  z-index: 990;
+  transition: var(--transition);
+}
+.floating-wa:hover { transform: scale(1.08); }
+
+/* Modals */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.modal.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 31, 42, 0.65);
+  backdrop-filter: blur(6px);
+}
+.modal-content {
+  position: relative;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(16px) scale(0.97);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1;
+}
+.modal.open .modal-content {
+  transform: translateY(0) scale(1);
+}
+.modal-sm { max-width: 460px; text-align: center; }
+.modal-md { max-width: 640px; }
+.modal-lg { max-width: 820px; padding: 16px; }
+.modal-xl { max-width: 1020px; padding: 0; overflow: hidden; display: flex; flex-direction: column; max-height: 92vh; }
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--bg-soft);
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 5;
+  transition: var(--transition);
+}
+.modal-close:hover { background: #e2ecef; }
+
+.modal-success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--teal-light);
+  color: var(--teal);
+  font-size: 30px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+}
+.confirm-details {
+  background: var(--bg-soft);
+  padding: 14px;
+  border-radius: 12px;
+  margin: 14px 0;
+  font-size: 14px;
+  text-align: left;
+  line-height: 1.5;
+}
+.modal-note { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+.modal-actions { display: flex; flex-direction: column; gap: 10px; }
+
+/* Lightbox & Doctor modal */
+.lightbox-body img {
+  width: 100%;
+  border-radius: 14px;
+  max-height: 65vh;
+  object-fit: contain;
+  background: #0b1f2a;
+}
+.lightbox-caption {
+  padding: 14px 8px 4px;
+  font-weight: 700;
+  color: var(--navy);
+  text-align: center;
+}
+.doc-modal-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+.doc-modal-grid img {
+  width: 100%;
+  border-radius: 16px;
+  aspect-ratio: 4/4.5;
+  object-fit: cover;
+}
+.doc-modal-info h3 { font-family: var(--font-display); font-size: 24px; color: var(--navy); }
+.doc-modal-info .spec { color: var(--teal); font-weight: 700; margin-bottom: 12px; }
+.doc-modal-info p { font-size: 14px; color: var(--muted); margin-bottom: 10px; }
+
+/* Admin Panel */
+.admin-header {
+  padding: 22px 26px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.admin-header h3 { font-family: var(--font-display); font-size: 20px; color: var(--navy); }
+.admin-sub { font-size: 12.5px; color: var(--muted); }
+.static-close { position: static; }
+.admin-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 12px 22px;
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+}
+.admin-tab {
+  border: none;
+  background: transparent;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.admin-tab.active {
+  background: #fff;
+  color: var(--teal-dark);
+  box-shadow: var(--shadow-sm);
+}
+.admin-body {
+  padding: 22px 26px;
+  overflow-y: auto;
+  flex: 1;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.admin-table th, .admin-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.admin-table th {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--bg-soft);
+}
+.status-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  display: inline-block;
+}
+.status-new { background: #fef3c7; color: #92400e; }
+.status-done { background: #dcfce7; color: #166534; }
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background: var(--bg-soft);
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+.admin-form-grid input, .admin-form-grid select, .admin-form-grid textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #fff;
+  font-size: 13.5px;
+}
+.admin-form-grid .full { grid-column: span 2; }
+.admin-actions-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+/* Toast */
+.toast-container {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.toast {
+  background: var(--navy);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  animation: toastIn 0.3s ease;
+}
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .nav { display: none; }
+  .burger { display: flex; }
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .bento-grid { grid-template-columns: 1fr 1fr; }
+  .bento-large, .bento-wide { grid-column: span 2; }
+  .promos-grid { grid-template-columns: 1fr; }
+  .booking-wrap, .contacts-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 680px) {
+  .top-bar-right { display: none; }
+  .stats-bar {
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+  }
+  .stat-item { border-right: none; }
+  .bento-grid { grid-template-columns: 1fr; }
+  .bento-large, .bento-wide { grid-column: span 1; }
+  .form-row { grid-template-columns: 1fr; }
+  .fc-1 { left: 8px; top: 10px; }
+  .fc-2 { right: 8px; bottom: 12px; }
+  .doc-modal-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .booking-card { padding: 22px; }
+  .admin-form-grid { grid-template-columns: 1fr; }
+  .admin-form-grid .full { grid-column: span 1; }
+}
+  </style>
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "ALMAZ DENTAL",
+    "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
+    "description": "Премиальная стоматологическая клиника в Бишкеке. Ортодонтия, брекет-системы, имплантация, терапия и эстетика.",
+    "telephone": "+996707433226",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "пр. Чингиза Айтматова, 154 (БЦ Aitmatov Plaza)",
+      "addressLocality": "Бишкек",
+      "addressCountry": "KG"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    ],
+    "priceRange": "1000 - 80000 KGS"
+  }
+  </script>
+  <style>
+    body.admin-only { min-height:100vh; overflow:hidden; background:#f4f8f9; }
+    body.admin-only > :not(#adminModal):not(#toastContainer) { display:none !important; }
+    body.admin-only #adminModal { position:fixed; inset:0; z-index:9999; display:flex; opacity:1; pointer-events:auto; padding:18px; background:#f4f8f9; }
+    body.admin-only #adminModal .modal-backdrop { display:none; }
+    body.admin-only #adminModal .modal-content { opacity:1; transform:none; max-width:1120px; width:100%; max-height:calc(100vh - 36px); margin:auto; box-shadow:0 24px 70px rgba(11,31,42,.12); }
+    .admin-back-link { display:inline-flex; align-items:center; justify-content:center; padding:10px 15px; border-radius:12px; background:#e6f7f5; color:#0a756c; font-weight:700; white-space:nowrap; }
+    .admin-back-link:hover { background:#d4f0ed; }
+    @media(max-width:680px) { body.admin-only #adminModal { padding:0; } body.admin-only #adminModal .modal-content { max-height:100vh; border-radius:0; } .admin-header { padding:18px !important; } .admin-back-link { margin-right:42px; } }
+  </style>
+</head>
+<body class="admin-only">
+
+  <!-- Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+  </div>
+
+  <!-- Top Info Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="pulse-dot"></span>
+        <span data-i18n="topbar_status">Принимаем пациентов в Бишкеке • Предварительная запись открыта</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="https://wa.me/996707433226" target="_blank" rel="noopener" class="top-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp: +996 707 433 226
+        </a>
+        <span class="divider">|</span>
+        <span>Бишкек, пр. Айтматова 154</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="ALMAZ DENTAL">
+        <div class="logo-mark">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 4C11.5 4 8 6.5 8 11.5C8 16.5 10.5 20 11.5 25.5C12 28 13.5 28.5 14.5 26C15.2 24.2 15.5 22 16 22C16.5 22 16.8 24.2 17.5 26C18.5 28.5 20 28 20.5 25.5C21.5 20 24 16.5 24 11.5C24 6.5 20.5 4 16 4Z" fill="currentColor"/>
+            <circle cx="16" cy="11" r="2.5" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">ALMAZ <strong>DENTAL</strong></span>
+          <span class="logo-sub" data-i18n="logo_sub">Стоматология & Ортодонтия</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">Главная</a>
+        <a href="#services" class="nav-link" data-i18n="nav_services">Услуги</a>
+        <a href="#doctors" class="nav-link" data-i18n="nav_doctors">Специалисты</a>
+        <a href="#gallery" class="nav-link" data-i18n="nav_gallery">До / После</a>
+        <a href="#reviews" class="nav-link" data-i18n="nav_reviews">Отзывы</a>
+        <a href="#contacts" class="nav-link" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="kg">KG</button>
+        </div>
+        <button class="btn btn-primary btn-sm open-booking-btn" data-i18n="btn_book">Записаться</button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <span class="logo-title">ALMAZ <strong>DENTAL</strong></span>
+      <button class="drawer-close" id="drawerClose">&times;</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#home" class="drawer-link" data-i18n="nav_home">Главная</a>
+      <a href="#services" class="drawer-link" data-i18n="nav_services">Услуги</a>
+      <a href="#doctors" class="drawer-link" data-i18n="nav_doctors">Специалисты</a>
+      <a href="#gallery" class="drawer-link" data-i18n="nav_gallery">До / После</a>
+      <a href="#promos" class="drawer-link" data-i18n="nav_promos">Акции</a>
+      <a href="#reviews" class="drawer-link" data-i18n="nav_reviews">Отзывы</a>
+      <a href="#booking" class="drawer-link" data-i18n="nav_booking">Онлайн-запись</a>
+      <a href="#contacts" class="drawer-link" data-i18n="nav_contacts">Контакты</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="https://wa.me/996707433226" target="_blank" class="btn btn-whatsapp w-full">
+        WhatsApp: +996 707 433 226
+      </a>
+      <button class="btn btn-primary w-full open-booking-btn" data-i18n="btn_book">Записаться на прием</button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge reveal">
+            <span class="badge-dot"></span>
+            <span data-i18n="hero_badge">Ортодонт с 8-летним стажем • 8000+ пациентов</span>
+          </div>
+          <h1 class="hero-title reveal delay-1">
+            <span data-i18n="hero_title_1">Здоровая и уверенная улыбка</span>
+            <span class="text-gradient" data-i18n="hero_title_2">без компромиссов</span>
+          </h1>
+          <p class="hero-desc reveal delay-2" data-i18n="hero_desc">
+            Премиальная стоматология в Бишкеке. Надежные брекет-системы, цифровая диагностика, имплантация и лечение без боли. Индивидуальный план для каждого пациента.
+          </p>
+          <div class="hero-cta reveal delay-3">
+            <button class="btn btn-primary btn-lg open-booking-btn">
+              <span data-i18n="hero_cta_primary">Записаться на консультацию</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#doctors" class="btn btn-outline btn-lg" data-i18n="hero_cta_secondary">Наши специалисты</a>
+          </div>
+
+          <div class="hero-trust reveal delay-4">
+            <div class="trust-avatars">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Пациент">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Пациент">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="Пациент">
+              <div class="avatar-more">8K+</div>
+            </div>
+            <div class="trust-text">
+              <div class="stars">★★★★★ <span>4.9 / 5</span></div>
+              <p data-i18n="hero_trust_text">Более 8000 довольных пациентов в Бишкеке и регионах</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-2">
+          <div class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Стоматология ALMAZ DENTAL Бишкек">
+            <div class="hero-image-overlay"></div>
+          </div>
+
+          <div class="floating-card fc-1">
+            <div class="fc-icon fc-teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div>
+              <strong data-i18n="fc1_title">8+ лет практики</strong>
+              <span data-i18n="fc1_sub">Врач-ортодонт Алмаз</span>
+            </div>
+          </div>
+
+          <div class="floating-card fc-2">
+            <div class="fc-icon fc-gold">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <strong data-i18n="fc2_title">Стерильность 100%</strong>
+              <span data-i18n="fc2_sub">Европейский протокол</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Strip -->
+      <div class="container">
+        <div class="stats-bar reveal">
+          <div class="stat-item">
+            <span class="stat-num" data-count="8">0</span><span class="stat-plus">+</span>
+            <span class="stat-label" data-i18n="stat_1">Лет стажа ортодонта</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="8000">0</span><span class="stat-plus">+</span>
+            <span class="stat-label" data-i18n="stat_2">Довольных пациентов</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="7">0</span><span class="stat-plus"></span>
+            <span class="stat-label" data-i18n="stat_3">Направлений лечения</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="98">0</span><span class="stat-plus">%</span>
+            <span class="stat-label" data-i18n="stat_4">Рекомендуют друзьям</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="section advantages-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="adv_tag">Почему выбирают нас</span>
+          <h2 class="section-title" data-i18n="adv_title">Стандарты премиальной стоматологии</h2>
+          <p class="section-subtitle" data-i18n="adv_subtitle">Мы объединили современные технологии, доказательную медицину и внимательное отношение к каждому пациенту.</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-large reveal">
+            <div class="bento-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 data-i18n="adv_1_title">Надежные брекет-системы и ортодонтия</h3>
+            <p data-i18n="adv_1_desc">Используем только сертифицированные брекет-системы и прозрачные элайнеры. Точная цифровая диагностика прикуса и 3D-моделирование результата до начала лечения.</p>
+            <div class="bento-highlight" data-i18n="adv_1_hl">8+ лет специализированного стажа у главврача</div>
+          </div>
+
+          <div class="bento-card reveal delay-1">
+            <div class="bento-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 data-i18n="adv_2_title">Лечение без боли и стресса</h3>
+            <p data-i18n="adv_2_desc">Современная анестезия, компьютерная диагностика и бережный подход даже в сложных клинических случаях.</p>
+          </div>
+
+          <div class="bento-card reveal delay-2">
+            <div class="bento-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 data-i18n="adv_3_title">Гарантия и стерильность</h3>
+            <p data-i18n="adv_3_desc">Автоклавы класса B, одноразовые расходники и официальная гарантия на все виды работ.</p>
+          </div>
+
+          <div class="bento-card bento-wide reveal delay-3">
+            <div class="bento-content">
+              <div class="bento-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 data-i18n="adv_4_title">Команда врачей и доступные цены</h3>
+              <p data-i18n="adv_4_desc">Все виды стоматологических услуг в одном месте: терапия, хирургия, имплантация, протезирование, детский прием и ортодонтия. Прозрачный план лечения с фиксированной сметой.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR SERVICES & FULL SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="serv_tag">Направления клиники</span>
+          <h2 class="section-title" data-i18n="serv_title">Все виды стоматологических услуг</h2>
+          <p class="section-subtitle" data-i18n="serv_subtitle">Подробные условия, состав лечения и актуальные цены. Нажмите «Записаться», чтобы выбрать услугу в форме.</p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Rendered by JS from state/services -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMOTIONS / АКЦИИ -->
+    <section class="section promos-section" id="promos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="promo_tag">Специальные предложения</span>
+          <h2 class="section-title" data-i18n="promo_title">Акции и выгодные пакеты</h2>
+        </div>
+
+        <div class="promos-grid">
+          <div class="promo-card promo-featured reveal">
+            <div class="promo-badge" data-i18n="promo_1_badge">Хит сезона</div>
+            <h3 data-i18n="promo_1_title">Бесплатная консультация ортодонта + план лечения</h3>
+            <p data-i18n="promo_1_desc">При записи через сайт: осмотр, оценка прикуса и составление пошагового плана исправления на брекетах или элайнерах — 0 сом.</p>
+            <div class="promo-price">
+              <span class="old-price">1 000 сом</span>
+              <span class="new-price">Бесплатно*</span>
+            </div>
+            <button class="btn btn-light open-booking-btn" data-service="braces" data-i18n="promo_btn">Получить предложение</button>
+          </div>
+
+          <div class="promo-card reveal delay-1">
+            <div class="promo-badge promo-badge-gold" data-i18n="promo_2_badge">Комплекс</div>
+            <h3 data-i18n="promo_2_title">Профессиональная гигиена + AirFlow + отбеливание</h3>
+            <p data-i18n="promo_2_desc">Комплексный уход за полостью рта перед установкой брекетов или после снятия системы. Скидка 20% на пакет.</p>
+            <div class="promo-price">
+              <span class="old-price">19 500 сом</span>
+              <span class="new-price">15 600 сом</span>
+            </div>
+            <button class="btn btn-outline open-booking-btn" data-service="whitening" data-i18n="promo_btn">Записаться по акции</button>
+          </div>
+
+          <div class="promo-card reveal delay-2">
+            <div class="promo-badge promo-badge-blue" data-i18n="promo_3_badge">Рассрочка 0%</div>
+            <h3 data-i18n="promo_3_title">Лечение на брекетах в рассрочку до 12 месяцев</h3>
+            <p data-i18n="promo_3_desc">Начните исправление прикуса сегодня с комфортными платежами без переплаты и банковских процентов.</p>
+            <div class="promo-price">
+              <span class="new-price" data-i18n="promo_3_price">от 4 500 сом/мес</span>
+            </div>
+            <button class="btn btn-outline open-booking-btn" data-service="braces" data-i18n="promo_btn">Рассчитать рассрочку</button>
+          </div>
+        </div>
+        <p class="promo-disclaimer" data-i18n="promo_disclaimer">*Демонстрационные условия акций для презентации сайта. Точные условия уточняйте у администратора.</p>
+      </div>
+    </section>
+
+    <!-- DOCTORS / SPECIALISTS -->
+    <section class="section doctors-section" id="doctors">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="doc_tag">Наша команда</span>
+          <h2 class="section-title" data-i18n="doc_title">Опытные специалисты клиники</h2>
+          <p class="section-subtitle" data-i18n="doc_subtitle">Врачи с профильным образованием, регулярным повышением квалификации и тысячами успешных случаев.</p>
+        </div>
+
+        <div class="doctors-grid" id="doctorsGrid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY BEFORE / AFTER -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="gal_tag">Результаты работ</span>
+          <h2 class="section-title" data-i18n="gal_title">Галерея: До и После</h2>
+          <p class="section-subtitle" data-i18n="gal_subtitle">Потяните ползунок, чтобы сравнить результат, или нажмите на карточку для увеличения.</p>
+        </div>
+
+        <div class="gallery-filters reveal" id="galleryFilters">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Все работы</button>
+          <button class="filter-btn" data-filter="braces" data-i18n="filter_braces">Брекеты и прикус</button>
+          <button class="filter-btn" data-filter="implant" data-i18n="filter_implant">Имплантация</button>
+          <button class="filter-btn" data-filter="esthetic" data-i18n="filter_esthetic">Эстетика и отбеливание</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="rev_tag">Мнения пациентов</span>
+          <h2 class="section-title" data-i18n="rev_title">Отзывы о лечении в ALMAZ DENTAL</h2>
+          <p class="section-subtitle" data-i18n="rev_subtitle">Ниже представлены демонстрационные примеры отзывов для презентации интерфейса.</p>
+        </div>
+
+        <div class="reviews-summary reveal">
+          <div class="rating-big">
+            <span class="rating-num">4.9</span>
+            <div>
+              <div class="stars-lg">★★★★★</div>
+              <span data-i18n="rev_based_on">На основе 8000+ визитов и отзывов</span>
+            </div>
+          </div>
+          <div class="rating-bars">
+            <div class="bar-row"><span>5 ★</span><div class="bar"><div style="width:94%"></div></div><span>94%</span></div>
+            <div class="bar-row"><span>4 ★</span><div class="bar"><div style="width:5%"></div></div><span>5%</span></div>
+            <div class="bar-row"><span>3 ★</span><div class="bar"><div style="width:1%"></div></div><span>1%</span></div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ONLINE BOOKING -->
+    <section class="section booking-section" id="booking">
+      <div class="container booking-wrap">
+        <div class="booking-info reveal">
+          <span class="section-tag" data-i18n="book_tag">Онлайн-запись</span>
+          <h2 class="section-title" data-i18n="book_title">Запишитесь на удобное время</h2>
+          <p data-i18n="book_desc">Оставьте заявку на сайте — администратор свяжется с вами в WhatsApp или по телефону для подтверждения даты и времени визита.</p>
+
+          <div class="booking-perks">
+            <div class="perk-item">
+              <div class="perk-check">✓</div>
+              <span data-i18n="book_perk_1">Бесплатная первичная консультация по акции</span>
+            </div>
+            <div class="perk-item">
+              <div class="perk-check">✓</div>
+              <span data-i18n="book_perk_2">Подбор удобного времени с 09:00 до 19:00</span>
+            </div>
+            <div class="perk-item">
+              <div class="perk-check">✓</div>
+              <span data-i18n="book_perk_3">Индивидуальный план и фиксированная смета</span>
+            </div>
+          </div>
+
+          <div class="booking-contact-box">
+            <p data-i18n="book_fast_contact">Нужна быстрая запись?</p>
+            <a href="https://wa.me/996707433226" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Написать в WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="booking-card reveal delay-1">
+          <form id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookName" data-i18n="form_name">Ваше имя *</label>
+                <input type="text" id="bookName" name="name" placeholder="Айбек / Айдана" required minlength="2">
+                <span class="error-msg" data-i18n="err_name">Укажите имя (минимум 2 символа)</span>
+              </div>
+              <div class="form-group">
+                <label for="bookPhone" data-i18n="form_phone">Телефон / WhatsApp *</label>
+                <input type="tel" id="bookPhone" name="phone" placeholder="+996 707 000 000" required>
+                <span class="error-msg" data-i18n="err_phone">Введите корректный номер телефона</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookService" data-i18n="form_service">Услуга *</label>
+                <select id="bookService" name="service" required></select>
+              </div>
+              <div class="form-group">
+                <label for="bookDoctor" data-i18n="form_doctor">Специалист</label>
+                <select id="bookDoctor" name="doctor"></select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookDate" data-i18n="form_date">Желаемая дата *</label>
+                <input type="date" id="bookDate" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="bookTime" data-i18n="form_time">Удобное время *</label>
+                <select id="bookTime" name="time" required>
+                  <option value="09:00">09:00 - 10:30</option>
+                  <option value="10:30">10:30 - 12:00</option>
+                  <option value="12:00">12:00 - 13:30</option>
+                  <option value="14:00">14:00 - 15:30</option>
+                  <option value="15:30">15:30 - 17:00</option>
+                  <option value="17:00">17:00 - 18:30</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="bookComment" data-i18n="form_comment">Комментарий (необязательно)</label>
+              <textarea id="bookComment" name="comment" rows="2" placeholder="Опишите кратко запрос..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg w-full" data-i18n="form_submit">Подтвердить заявку</button>
+            <p class="form-privacy" data-i18n="form_privacy">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для записи на прием.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS & MAP -->
+    <section class="section contacts-section" id="contacts">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="cont_tag">Контакты</span>
+          <h2 class="section-title" data-i18n="cont_title">Как нас найти в Бишкеке</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="cont_address_label">Адрес клиники</h4>
+                <p id="contactAddress">г. Бишкек, пр. Чингиза Айтматова, 154 (ориентир: пересечение с ул. Токомбаева)</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="cont_phone_label">Телефон и WhatsApp</h4>
+                <p><a href="tel:+996707433226" class="accent-link">+996 707 433 226</a></p>
+                <p><a href="https://wa.me/996707433226" target="_blank" rel="noopener" class="accent-link">wa.me/996707433226</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="cont_hours_label">График работы</h4>
+                <p data-i18n="cont_hours_val">Пн – Сб: 09:00 – 19:00 • Вс: по предварительной записи</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <h4>Instagram</h4>
+                <p><a href="https://instagram.com/almaz_stomatolog" target="_blank" rel="noopener" class="accent-link">@almaz_stomatolog</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card reveal delay-1">
+            <iframe
+              title="Карта клиники ALMAZ DENTAL в Бишкеке"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.3224737052595!2d74.61459127628466!3d42.83731047115998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x389eb7d3b6e9c6b1%3A0x7e1e4b0e1b1e1e1e!2sAitmatov%20Ave%2C%20Bishkek!5e0!3m2!1sru!2skg!4v1700000000000!5m2!1sru!2skg"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Bishkek+Aitmatov+Avenue+154" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="btn_route_google">Маршрут в Google Maps</a>
+              <a href="https://2gis.kg/bishkek/search/пр.%20Чингиза%20Айтматова%20154" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="btn_route_2gis">Открыть в 2GIS</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-title">ALMAZ <strong>DENTAL</strong></span>
+        <p data-i18n="footer_desc">Современная стоматология и ортодонтия в Бишкеке. Здоровые улыбки для всей семьи.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_nav">Навигация</h4>
+        <a href="#services" data-i18n="nav_services">Услуги</a>
+        <a href="#doctors" data-i18n="nav_doctors">Специалисты</a>
+        <a href="#gallery" data-i18n="nav_gallery">До / После</a>
+        <a href="#reviews" data-i18n="nav_reviews">Отзывы</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_contacts">Контакты</h4>
+        <a href="tel:+996707433226">+996 707 433 226</a>
+        <a href="https://wa.me/996707433226" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/almaz_stomatolog" target="_blank" rel="noopener">@almaz_stomatolog</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> ALMAZ DENTAL (Бишкек). <span data-i18n="footer_rights">Демонстрационный сайт для презентации клиенту.</span></span>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/996707433226" target="_blank" rel="noopener" class="floating-wa" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- MODAL: BOOKING SUCCESS CONFIRMATION -->
+  <div class="modal" id="confirmModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content modal-sm">
+      <button class="modal-close" data-close-modal>&times;</button>
+      <div class="modal-success-icon">✓</div>
+      <h3 data-i18n="modal_conf_title">Заявка успешно отправлена!</h3>
+      <p id="confirmDetails" class="confirm-details"></p>
+      <p class="modal-note" data-i18n="modal_conf_note">Администратор свяжется с вами в ближайшее время. Вы также можете продублировать запись в WhatsApp.</p>
+      <div class="modal-actions">
+        <a href="https://wa.me/996707433226" target="_blank" rel="noopener" class="btn btn-whatsapp" id="confirmWaLink" data-i18n="modal_wa_btn">Продублировать в WhatsApp</a>
+        <button class="btn btn-outline" data-close-modal data-i18n="modal_ok">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: LIGHTBOX GALLERY -->
+  <div class="modal" id="lightboxModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content modal-lg lightbox-content">
+      <button class="modal-close" data-close-modal>&times;</button>
+      <div class="lightbox-body" id="lightboxBody"></div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: DOCTOR DETAIL -->
+  <div class="modal" id="doctorModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content modal-md">
+      <button class="modal-close" data-close-modal>&times;</button>
+      <div id="doctorModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ADMIN PANEL -->
+  <div class="modal open" id="adminModal" aria-hidden="false">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content modal-xl admin-modal-content">
+      <div class="admin-header">
+        <div>
+          <h3 data-i18n="admin_title">Панель управления сайтом (Демо)</h3>
+          <p class="admin-sub" data-i18n="admin_sub">Изменения сохраняются в localStorage браузера и сразу обновляют сайт.</p>
+        </div>
+        <a class="admin-back-link" href="./" aria-label="Вернуться на сайт">← На сайт</a>
+      </div>
+      <div class="admin-tabs">
+        <button class="admin-tab active" data-tab="bookings" data-i18n="admin_tab_bookings">Заявки</button>
+        <button class="admin-tab" data-tab="services" data-i18n="admin_tab_services">Услуги и цены</button>
+        <button class="admin-tab" data-tab="doctors" data-i18n="admin_tab_doctors">Врачи</button>
+        <button class="admin-tab" data-tab="gallery" data-i18n="admin_tab_gallery">Галерея</button>
+        <button class="admin-tab" data-tab="reviews" data-i18n="admin_tab_reviews">Отзывы</button>
+        <button class="admin-tab" data-tab="settings" data-i18n="admin_tab_settings">Настройки / Бэкап</button>
+      </div>
+      <div class="admin-body" id="adminBody"></div>
+    </div>
+  </div>
+
+  <script>
+/* ==========================================================================
+   ALMAZ DENTAL — Application Logic, i18n (RU/KG), Before-After Slider & Admin CRUD
+   ========================================================================== */
+
+const STORAGE_KEY = 'almaz_dental_state_v1';
+const LANG_KEY = 'almaz_dental_lang';
+
+/* --------------------------------------------------------------------------
+   1. DEFAULT DATA (Демонстрационные данные на основе @almaz_stomatolog)
+   -------------------------------------------------------------------------- */
+const DEFAULT_DATA = {
+  settings: {
+    phone: '+996 707 433 226',
+    whatsapp: '996707433226',
+    address: 'г. Бишкек, пр. Чингиза Айтматова, 154 (ориентир: пересечение с ул. Токомбаева)',
+    instagram: 'almaz_stomatolog'
+  },
+  services: [
+    {
+      id: 'braces',
+      icon: '🦷',
+      category: 'ortho',
+      duration: '40–60 мин',
+      price: 'от 45 000 сом',
+      title_ru: 'Брекеты и Ортодонтия',
+      title_kg: 'Брекеттер жана Ортодонтия',
+      desc_ru: 'Исправление прикуса у подростков и взрослых. Надежные брекет-системы (металл, керамика, сапфир) и элайнеры под контролем ортодонта со стажем 8+ лет.',
+      desc_kg: 'Тишти тууралоо жана тиш катарларын оңдоо. Ишенимдүү брекет-системалар жана элайнерлер.',
+      features_ru: ['3D-диагностика прикуса', 'Металлические и эстетические системы', 'Рассрочка 0% до 12 мес.'],
+      features_kg: ['3D-диагностика', 'Металл жана эстетикалык системалар', '12 айга чейин 0% бөлүп төлөө']
+    },
+    {
+      id: 'implant',
+      icon: '🔩',
+      category: 'surgery',
+      duration: '30–90 мин',
+      price: 'от 35 000 сом',
+      title_ru: 'Имплантация зубов',
+      title_kg: 'Тиш имплантациялоо',
+      desc_ru: 'Восстановление утраченных зубов имплантами премиум-класса (Straumann, Osstem, Nobel). Одномоментная имплантация и протокол All-on-4/6.',
+      desc_kg: 'Жоголгон тиштерди премиум импланттар менен калыбына келтирүү. Бир жолку имплантация.',
+      features_ru: ['Пожизненная гарантия на имплант', 'Цифровая навигация', 'Минимальный период реабилитации'],
+      features_kg: ['Имплантка өмүр бою кепилдик', 'Цифралык навигация', 'Тез айыгуу']
+    },
+    {
+      id: 'therapy',
+      icon: '🛡️',
+      category: 'therapy',
+      duration: '30–60 мин',
+      price: 'от 1 500 сом',
+      title_ru: 'Лечение зубов (Терапия)',
+      title_kg: 'Тиштерди дарылоо (Терапия)',
+      desc_ru: 'Лечение кариеса, пульпита и каналов под микроскопом. Художественная реставрация светокомпозитами с идеальным подбором оттенка.',
+      desc_kg: 'Кариес, пульпит жана тамыр каналдарын микроскоп астында дарылоо. Эстетикалык реставрация.',
+      features_ru: ['Анестезия последнего поколения', 'Лечение каналов без боли', 'Гарантия на пломбы'],
+      features_kg: ['Заманбап анестезия', 'Ооруусуз дарылоо', 'Пломбага кепилдик']
+    },
+    {
+      id: 'whitening',
+      icon: '✨',
+      category: 'esthetic',
+      duration: '45–60 мин',
+      price: 'от 12 000 сом',
+      title_ru: 'Отбеливание и Гигиена',
+      title_kg: 'Тиштерди агартуу жана Гигиена',
+      desc_ru: 'Профессиональная чистка AirFlow, снятие налета и камня, безопасное кабинетное отбеливание Philips ZOOM 4.',
+      desc_kg: 'AirFlow профессионалдык тазалоо жана коопсуз Phillips ZOOM 4 агартуу.',
+      features_ru: ['Осветление до 6–8 тонов', 'Бережно для эмали', 'Видимый результат за 1 визит'],
+      features_kg: ['6–8 тонго чейин агартуу', 'Эмалга коопсуз', '1 визитте натыйжа']
+    },
+    {
+      id: 'prosthetics',
+      icon: '👑',
+      category: 'esthetic',
+      duration: '40–60 мин',
+      price: 'от 18 000 сом',
+      title_ru: 'Протезирование',
+      title_kg: 'Протездөө',
+      desc_ru: 'Коронки из диоксида циркония, керамические виниры E.max, мостовидные и съемные протезы. Точность по 3D-слепку.',
+      desc_kg: 'Цирконий коронкалар, E.max винирлер, көпүрө жана алынуучу протездер.',
+      features_ru: ['Цифровой 3D-сканер вместо слепков', 'Естественная эстетика', 'Срок службы 10+ лет'],
+      features_kg: ['3D-сканер', 'Табигый эстетика', '10+ жыл кызмат']
+    },
+    {
+      id: 'removal',
+      icon: '🩺',
+      category: 'surgery',
+      duration: '20–45 мин',
+      price: 'от 3 500 сом',
+      title_ru: 'Удаление зубов',
+      title_kg: 'Тиштерди жулуу',
+      desc_ru: 'Атравматичное удаление зубов и сложных зубов мудрости («восьмерок»). Быстрое заживление и четкие рекомендации.',
+      desc_kg: 'Тиштерди жана акыл тиштерди («сегизинчилерди») ооруусуз жана травмасыз жулуу.',
+      features_ru: ['Удаление зубов мудрости', 'Минимум отечности', 'Поддержка после процедуры'],
+      features_kg: ['Акыл тиштерин жулуу', 'Аз шишик', 'Процедурадан кийин колдоо']
+    },
+    {
+      id: 'kids',
+      icon: '🧸',
+      category: 'kids',
+      duration: '20–40 мин',
+      price: 'от 1 200 сом',
+      title_ru: 'Детская стоматология',
+      title_kg: 'Балдар стоматологиясы',
+      desc_ru: 'Лечение молочных зубов в игровой форме, герметизация фиссур, фторирование и бережная адаптация ребенка к врачу.',
+      desc_kg: 'Сүт тиштерин оюн түрүндө дарылоо, фторирование жана баланы стоматологго көнүктүрүү.',
+      features_ru: ['Без стресса и страха', 'Безопасные материалы', 'Опытный детский врач'],
+      features_kg: ['Стрессиз жана коркуусуз', 'Коопсуз материалдар', 'Тажрыйбалуу балдар врачы']
+    }
+  ],
+  doctors: [
+    {
+      id: 'almaz',
+      name: 'Алмаз Асанов',
+      spec_ru: 'Главный врач • Врач-ортодонт',
+      spec_kg: 'Башкы дарыгер • Ортодонт',
+      exp: '8+ лет стажа',
+      education_ru: 'КГМА им. И.К. Ахунбаева, ординатура по специальности «Ортодонтия». Сертифицированный специалист по брекет-системам и элайнерам.',
+      education_kg: 'И.К. Ахунбаев атындагы КММА, «Ортодонтия» боюнча ординатура. Брекет-системалар боюнча сертификатталган адис.',
+      photo: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80',
+      patients: '8000+ пациентов'
+    },
+    {
+      id: 'aidana',
+      name: 'Айдана Бекова',
+      spec_ru: 'Стоматолог-терапевт, эндодонтист',
+      spec_kg: 'Стоматолог-терапевт, эндодонтист',
+      exp: '7 лет стажа',
+      education_ru: 'КРСУ, специализация по эндодонтическому лечению под микроскопом и эстетической реставрации зубов.',
+      education_kg: 'КРСУ, микроскоп астында эндодонтиялык дарылоо жана эстетикалык реставрация боюнча адистик.',
+      photo: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80',
+      patients: '3500+ пациентов'
+    },
+    {
+      id: 'timur',
+      name: 'Тимур Осмонов',
+      spec_ru: 'Хирург-имплантолог',
+      spec_kg: 'Хирург-имплантолог',
+      exp: '10 лет стажа',
+      education_ru: 'КГМА, курсы имплантологии Straumann & Nobel Biocare, костная пластика и All-on-4/6.',
+      education_kg: 'КГМА, Straumann & Nobel Biocare имплантология курстары, сөөк пластикасы жана All-on-4/6.',
+      photo: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80',
+      patients: '4000+ операций'
+    },
+    {
+      id: 'aliya',
+      name: 'Алия Садыкова',
+      spec_ru: 'Детский стоматолог',
+      spec_kg: 'Балдар стоматологу',
+      exp: '6 лет стажа',
+      education_ru: 'КГМА, детская стоматология, адаптационные протоколы и профилактика кариеса у детей.',
+      education_kg: 'КГМА, балдар стоматологиясы, балдарда кариести алдын алуу жана адаптация.',
+      photo: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80',
+      patients: '2800+ детей'
+    }
+  ],
+  gallery: [
+    {
+      id: 'g1',
+      category: 'braces',
+      title_ru: 'Исправление скученности зубов (брекеты)',
+      title_kg: 'Тиштердин тыгыздыгын брекет менен оңдоо',
+      period: '14 месяцев',
+      before: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80',
+      after: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80'
+    },
+    {
+      id: 'g2',
+      category: 'braces',
+      title_ru: 'Керамические брекеты и коррекция прикуса',
+      title_kg: 'Керамикалык брекеттер жана тишти түзөтүү',
+      period: '18 месяцев',
+      before: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80',
+      after: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80'
+    },
+    {
+      id: 'g3',
+      category: 'implant',
+      title_ru: 'Имплантация переднего зуба под ключ',
+      title_kg: 'Алдыңкы тишти имплантациялоо',
+      period: '4 месяца',
+      before: 'https://images.unsplash.com/photo-1595003500447-804d5e5e0d3b?auto=format&fit=crop&w=800&q=80',
+      after: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80'
+    },
+    {
+      id: 'g4',
+      category: 'esthetic',
+      title_ru: 'Отбеливание ZOOM 4 + реставрация',
+      title_kg: 'ZOOM 4 агартуу жана реставрация',
+      period: '1 визит',
+      before: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80',
+      after: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80'
+    }
+  ],
+  reviews: [
+    {
+      id: 'r1',
+      name: 'Айбек К.',
+      service_ru: 'Брекеты, 14 месяцев',
+      service_kg: 'Брекеттер, 14 ай',
+      rating: 5,
+      text_ru: 'Отличная клиника! Доктор Алмаз подробно объяснил план лечения, поставил надежные брекеты. За год улыбка полностью преобразилась, прикус идеальный.',
+      text_kg: 'Мыкты клиника! Дарыгер Алмаз планды түшүндүрүп, брекеттерди койду. Бир жылда жылмаюум таптакыр өзгөрдү.'
+    },
+    {
+      id: 'r2',
+      name: 'Нурзат С.',
+      service_ru: 'Имплантация Osstem',
+      service_kg: 'Osstem имплантация',
+      rating: 5,
+      text_ru: 'Поставили имплант на нижнюю челюсть. Прошло без боли, все стерильно, врач на связи даже после процедуры. Рекомендую в Бишкеке!',
+      text_kg: 'Төмөнкү жаакка имплант коюлду. Ооруусуз өттү, бардыгы стерилдүү. Бишкекте сунуштайм!'
+    },
+    {
+      id: 'r3',
+      name: 'Елена В.',
+      service_ru: 'Отбеливание + гигиена',
+      service_kg: 'Агартуу + гигиена',
+      rating: 5,
+      text_ru: 'Делала AirFlow и отбеливание перед свадьбой. Результат потрясающий, зубы посветлели на несколько тонов без чувствительности.',
+      text_kg: 'Той алдында AirFlow жана агартуу жасаттым. Натыйжа укмуш, тиштер бир нече тонго ак болду.'
+    },
+    {
+      id: 'r4',
+      name: 'Бакыт О.',
+      service_ru: 'Лечение зуба мудрости',
+      service_kg: 'Акыл тишин дарылоо',
+      rating: 5,
+      text_ru: 'Долго боялся удалять «восьмерку», но здесь все сделали максимально аккуратно и быстро. Отека почти не было.',
+      text_kg: '«Сегизинчи» тишти жулуудан коркчум, биринчи жолу абдан тез жана оңой өттү.'
+    }
+  ],
+  bookings: [
+    {
+      id: 'B-1001',
+      name: 'Айпери М.',
+      phone: '+996 555 123 456',
+      service: 'Брекеты и Ортодонтия',
+      doctor: 'Алмаз Асанов',
+      date: '2025-05-20',
+      time: '10:30',
+      comment: 'Хочу консультацию по керамическим брекетам',
+      status: 'new',
+      createdAt: '2025-05-15 14:22'
+    }
+  ]
+};
+
+/* --------------------------------------------------------------------------
+   2. I18N DICTIONARY (RU & KG)
+   -------------------------------------------------------------------------- */
+const I18N = {
+  ru: {
+    topbar_status: 'Принимаем пациентов в Бишкеке • Предварительная запись открыта',
+    logo_sub: 'Стоматология & Ортодонтия',
+    nav_home: 'Главная',
+    nav_services: 'Услуги',
+    nav_doctors: 'Специалисты',
+    nav_gallery: 'До / После',
+    nav_promos: 'Акции',
+    nav_reviews: 'Отзывы',
+    nav_booking: 'Онлайн-запись',
+    nav_contacts: 'Контакты',
+    btn_book: 'Записаться',
+    hero_badge: 'Ортодонт с 8-летним стажем • 8000+ пациентов',
+    hero_title_1: 'Здоровая и уверенная улыбка',
+    hero_title_2: 'без компромиссов',
+    hero_desc: 'Премиальная стоматология в Бишкеке. Надежные брекет-системы, цифровая диагностика, имплантация и лечение без боли. Индивидуальный план для каждого пациента.',
+    hero_cta_primary: 'Записаться на консультацию',
+    hero_cta_secondary: 'Наши специалисты',
+    hero_trust_text: 'Более 8000 довольных пациентов в Бишкеке и регионах',
+    fc1_title: '8+ лет практики',
+    fc1_sub: 'Врач-ортодонт Алмаз',
+    fc2_title: 'Стерильность 100%',
+    fc2_sub: 'Европейский протокол',
+    stat_1: 'Лет стажа ортодонта',
+    stat_2: 'Довольных пациентов',
+    stat_3: 'Направлений лечения',
+    stat_4: 'Рекомендуют друзьям',
+    adv_tag: 'Почему выбирают нас',
+    adv_title: 'Стандарты премиальной стоматологии',
+    adv_subtitle: 'Мы объединили современные технологии, доказательную медицину и внимательное отношение к каждому пациенту.',
+    adv_1_title: 'Надежные брекет-системы и ортодонтия',
+    adv_1_desc: 'Используем только сертифицированные брекет-системы и прозрачные элайнеры. Точная цифровая диагностика прикуса и 3D-моделирование результата до начала лечения.',
+    adv_1_hl: '8+ лет специализированного стажа у главврача',
+    adv_2_title: 'Лечение без боли и стресса',
+    adv_2_desc: 'Современная анестезия, компьютерная диагностика и бережный подход даже в сложных клинических случаях.',
+    adv_3_title: 'Гарантия и стерильность',
+    adv_3_desc: 'Автоклавы класса B, одноразовые расходники и официальная гарантия на все виды работ.',
+    adv_4_title: 'Команда врачей и доступные цены',
+    adv_4_desc: 'Все виды стоматологических услуг в одном месте: терапия, хирургия, имплантация, протезирование, детский прием и ортодонтия. Прозрачный план лечения с фиксированной сметой.',
+    serv_tag: 'Направления клиники',
+    serv_title: 'Все виды стоматологических услуг',
+    serv_subtitle: 'Подробные условия, состав лечения и актуальные цены. Нажмите «Записаться», чтобы выбрать услугу в форме.',
+    serv_book_btn: 'Записаться',
+    promo_tag: 'Специальные предложения',
+    promo_title: 'Акции и выгодные пакеты',
+    promo_1_badge: 'Хит сезона',
+    promo_1_title: 'Бесплатная консультация ортодонта + план лечения',
+    promo_1_desc: 'При записи через сайт: осмотр, оценка прикуса и составление пошагового плана исправления на брекетах или элайнерах — 0 сом.',
+    promo_2_badge: 'Комплекс',
+    promo_2_title: 'Профессиональная гигиена + AirFlow + отбеливание',
+    promo_2_desc: 'Комплексный уход за полостью рта перед установкой брекетов или после снятия системы. Скидка 20% на пакет.',
+    promo_3_badge: 'Рассрочка 0%',
+    promo_3_title: 'Лечение на брекетах в рассрочку до 12 месяцев',
+    promo_3_desc: 'Начните исправление прикуса сегодня с комфортными платежами без переплаты и банковских процентов.',
+    promo_3_price: 'от 4 500 сом/мес',
+    promo_btn: 'Получить предложение',
+    promo_disclaimer: '*Демонстрационные условия акций для презентации сайта. Точные условия уточняйте у администратора.',
+    doc_tag: 'Наша команда',
+    doc_title: 'Опытные специалисты клиники',
+    doc_subtitle: 'Врачи с профильным образованием, регулярным повышением квалификации и тысячами успешных случаев.',
+    doc_more: 'Подробнее',
+    doc_book: 'Запись',
+    gal_tag: 'Результаты работ',
+    gal_title: 'Галерея: До и После',
+    gal_subtitle: 'Потяните ползунок, чтобы сравнить результат, или нажмите на карточку для увеличения.',
+    filter_all: 'Все работы',
+    filter_braces: 'Брекеты и прикус',
+    filter_implant: 'Имплантация',
+    filter_esthetic: 'Эстетика и отбеливание',
+    gal_zoom: 'Увеличить',
+    rev_tag: 'Мнения пациентов',
+    rev_title: 'Отзывы о лечении в ALMAZ DENTAL',
+    rev_subtitle: 'Ниже представлены демонстрационные примеры отзывов для презентации интерфейса.',
+    rev_based_on: 'На основе 8000+ визитов и отзывов',
+    demo_review_badge: 'Демо-пример отзыва',
+    book_tag: 'Онлайн-запись',
+    book_title: 'Запишитесь на удобное время',
+    book_desc: 'Оставьте заявку на сайте — администратор свяжется с вами в WhatsApp или по телефону для подтверждения даты и времени визита.',
+    book_perk_1: 'Бесплатная первичная консультация по акции',
+    book_perk_2: 'Подбор удобного времени с 09:00 до 19:00',
+    book_perk_3: 'Индивидуальный план и фиксированная смета',
+    book_fast_contact: 'Нужна быстрая запись?',
+    form_name: 'Ваше имя *',
+    form_phone: 'Телефон / WhatsApp *',
+    form_service: 'Услуга *',
+    form_doctor: 'Специалист',
+    form_doctor_any: 'Любой свободный врач',
+    form_date: 'Желаемая дата *',
+    form_time: 'Удобное время *',
+    form_comment: 'Комментарий (необязательно)',
+    form_submit: 'Подтвердить заявку',
+    form_privacy: 'Нажимая кнопку, вы соглашаетесь на обработку контактных данных для записи на прием.',
+    err_name: 'Укажите имя (минимум 2 символа)',
+    err_phone: 'Введите корректный номер телефона',
+    cont_tag: 'Контакты',
+    cont_title: 'Как нас найти в Бишкеке',
+    cont_address_label: 'Адрес клиники',
+    cont_phone_label: 'Телефон и WhatsApp',
+    cont_hours_label: 'График работы',
+    cont_hours_val: 'Пн – Сб: 09:00 – 19:00 • Вс: по предварительной записи',
+    btn_route_google: 'Маршрут в Google Maps',
+    btn_route_2gis: 'Открыть в 2GIS',
+    footer_desc: 'Современная стоматология и ортодонтия в Бишкеке. Здоровые улыбки для всей семьи.',
+    footer_nav: 'Навигация',
+    footer_contacts: 'Контакты',
+    footer_demo: 'Демо-доступ',
+    footer_demo_desc: 'Панель управления контентом (демо-режим на базе браузера)',
+    btn_admin: 'Открыть админ-панель',
+    footer_rights: 'Демонстрационный сайт для презентации клиенту.',
+    modal_conf_title: 'Заявка успешно отправлена!',
+    modal_conf_note: 'Администратор свяжется с вами в ближайшее время. Вы также можете продублировать запись в WhatsApp.',
+    modal_wa_btn: 'Продублировать в WhatsApp',
+    modal_ok: 'Понятно',
+    admin_title: 'Панель управления сайтом (Демо)',
+    admin_sub: 'Изменения сохраняются в localStorage браузера и сразу обновляют сайт.',
+    admin_tab_bookings: 'Заявки',
+    admin_tab_services: 'Услуги и цены',
+    admin_tab_doctors: 'Врачи',
+    admin_tab_gallery: 'Галерея',
+    admin_tab_reviews: 'Отзывы',
+    admin_tab_settings: 'Настройки / Бэкап'
+  },
+  kg: {
+    topbar_status: 'Бишкекте бейтаптарды кабыл алабыз • Алдын ала жазылуу ачык',
+    logo_sub: 'Стоматология & Ортодонтия',
+    nav_home: 'Башкы бет',
+    nav_services: 'Кызматтар',
+    nav_doctors: 'Адистер',
+    nav_gallery: 'Мурун / Кийин',
+    nav_promos: 'Акциялар',
+    nav_reviews: 'Пикирлер',
+    nav_booking: 'Онлайн-жазылуу',
+    nav_contacts: 'Байланыш',
+    btn_book: 'Жазылуу',
+    hero_badge: '8 жылдык стажы бар ортодонт • 8000+ бейтап',
+    hero_title_1: 'Дени сак жана ишенимдүү жылмаюу',
+    hero_title_2: 'компромисссиз',
+    hero_desc: 'Бишкектеги премиум стоматология. Ишенимдүү брекет-системалар, цифралык диагностика, имплантация жана ооруусуз дарылоо.',
+    hero_cta_primary: 'Консультацияга жазылуу',
+    hero_cta_secondary: 'Биздин адистер',
+    hero_trust_text: 'Бишкек жана аймактар боюнча 8000ден ашык ыраазы бейтаптар',
+    fc1_title: '8+ жыл тажрыйба',
+    fc1_sub: 'Ортодонт дарыгер Алмаз',
+    fc2_title: '100% стерилдүүлүк',
+    fc2_sub: 'Европалык протокол',
+    stat_1: 'Ортодонттун стажы',
+    stat_2: 'Ыраазы бейтаптар',
+    stat_3: 'Дарылоо багыттары',
+    stat_4: 'Досторуна сунуштайт',
+    adv_tag: 'Эмнеге бизди тандашат',
+    adv_title: 'Премиум стоматология стандарттары',
+    adv_subtitle: 'Заманбап технологияларды, далилдүү медицинаны жана ар бир бейтапка көңүл бурууну айкалыштырдык.',
+    adv_1_title: 'Ишенимдүү брекет-системалар жана ортодонтия',
+    adv_1_desc: 'Сертификатталган брекет-системалар жана элайнерлер. Тишти тууралоонун 3D-диагностикасы.',
+    adv_1_hl: 'Башкы дарыгердин 8+ жылдык адистик стажы',
+    adv_2_title: 'Ооруусуз жана стрессиз дарылоо',
+    adv_2_desc: 'Заманбап анестезия, компьютердик диагностика жана аяр мамиле.',
+    adv_3_title: 'Кепилдик жана стерилдүүлүк',
+    adv_3_desc: 'B классындагы автоклавдар, бир жолку колдонулуучу материалдар жана расмий кепилдик.',
+    adv_4_title: 'Дарыгерлер командасы жана ыңгайлуу баа',
+    adv_4_desc: 'Бардык стоматологиялык кызматтар бир жерде: терапия, хирургия, имплантация, протездөө, балдар жана ортодонтия.',
+    serv_tag: 'Клиника багыттары',
+    serv_title: 'Стоматологиялык кызматтардын бардык түрлөрү',
+    serv_subtitle: 'Толук шарттар, дарылоо курамы жана баалар. Формага тандоо үчүн «Жазылуу» баскычын басыңыз.',
+    serv_book_btn: 'Жазылуу',
+    promo_tag: 'Атайын сунуштар',
+    promo_title: 'Акциялар жана пайдалуу пакеттер',
+    promo_1_badge: 'Сезондун хити',
+    promo_1_title: 'Ортодонттун акысыз консультациясы + дарылоо планы',
+    promo_1_desc: 'Сайт аркылуу жазылганда: кароо, тиштин абалын баалоо жана брекет/элайнер планы — 0 сом.',
+    promo_2_badge: 'Комплекс',
+    promo_2_title: 'Кесиптик гигиена + AirFlow + агартуу',
+    promo_2_desc: 'Брекет коюудан мурун же кийин ооз көңдөйүн комплекстик тазалоо. 20% арзандатуу.',
+    promo_3_badge: '0% бөлүп төлөө',
+    promo_3_title: 'Брекет менен дарылоону 12 айга бөлүп төлөө',
+    promo_3_desc: 'Бүгүн эле баштаңыз, пайызсыз ыңгайлуу төлөмдөр менен.',
+    promo_3_price: 'айына 4 500 сомдон',
+    promo_btn: 'Сунушту алуу',
+    promo_disclaimer: '*Демонстрациялык акция шарттары. Так маалыматты администратордон билиңиз.',
+    doc_tag: 'Биздин команда',
+    doc_title: 'Клиниканын тажрыйбалуу адистери',
+    doc_subtitle: 'Профилдик билимге ээ, дайыма квалификациясын жогорулатып турган дарыгерлер.',
+    doc_more: 'Кененирээк',
+    doc_book: 'Жазылуу',
+    gal_tag: 'Иштин натыйжалары',
+    gal_title: 'Галерея: Мурун жана Кийин',
+    gal_subtitle: 'Натыйжаны салыштыруу үчүн сыдыргычты жылдырыңыз же чоңойтуу үчүн басыңыз.',
+    filter_all: 'Бардык иштер',
+    filter_braces: 'Брекеттер жана тиш',
+    filter_implant: 'Имплантация',
+    filter_esthetic: 'Эстетика жана агартуу',
+    gal_zoom: 'Чоңойтуу',
+    rev_tag: 'Бейтаптардын пикирлери',
+    rev_title: 'ALMAZ DENTAL жөнүндө пикирлер',
+    rev_subtitle: 'Төмөндө интерфейсти көрсөтүү үчүн демонстрациялык пикирлер берилген.',
+    rev_based_on: '8000+ кабыл алуу жана пикирдин негизинде',
+    demo_review_badge: 'Демо-пикир үлгүсү',
+    book_tag: 'Онлайн-жазылуу',
+    book_title: 'Ыңгайлуу убакытка жазылыңыз',
+    book_desc: 'Сайтка арыз калтырыңыз — администратор WhatsApp же телефон аркылуу байланышып, убакытты тактайт.',
+    book_perk_1: 'Акция боюнча акысыз алгачкы консультация',
+    book_perk_2: '09:00дөн 19:00гө чейин ыңгайлуу убакыт тандоо',
+    book_perk_3: 'Жеке план жана так смета',
+    book_fast_contact: 'Тез жазылуу керекпи?',
+    form_name: 'Сиздин атыңыз *',
+    form_phone: 'Телефон / WhatsApp *',
+    form_service: 'Кызмат *',
+    form_doctor: 'Адис',
+    form_doctor_any: 'Каалаган бош дарыгер',
+    form_date: 'Каалаган күн *',
+    form_time: 'Ыңгайлуу убакыт *',
+    form_comment: 'Комментарий (милдеттүү эмес)',
+    form_submit: 'Арызды ырастоо',
+    form_privacy: 'Баскычты басуу менен байланыш маалыматтарын иштетүүгө макул болосуз.',
+    err_name: 'Атыңызды жазыңыз (кеминде 2 тамга)',
+    err_phone: 'Туура телефон номерин киргизиңиз',
+    cont_tag: 'Байланыш',
+    cont_title: 'Бишкектен бизди кантип табууга болот',
+    cont_address_label: 'Клиниканын дареги',
+    cont_phone_label: 'Телефон жана WhatsApp',
+    cont_hours_label: 'Иш убактысы',
+    cont_hours_val: 'Дүй – Ишм: 09:00 – 19:00 • Жек: алдын ала жазылуу боюнча',
+    btn_route_google: 'Google Maps маршруту',
+    btn_route_2gis: '2GIS ачуу',
+    footer_desc: 'Бишкектеги заманбап стоматология жана ортодонтия. Үй-бүлөңүз үчүн дени сак жылмаюу.',
+    footer_nav: 'Навигация',
+    footer_contacts: 'Байланыш',
+    footer_demo: 'Демо-кирүү',
+    footer_demo_desc: 'Контентти башкаруу панели (браузердеги демо-режим)',
+    btn_admin: 'Админ-панелди ачуу',
+    footer_rights: 'Кардарга көрсөтүү үчүн демонстрациялык сайт.',
+    modal_conf_title: 'Арыз ийгиликтүү жөнөтүлдү!',
+    modal_conf_note: 'Администратор жакын арада сиз менен байланышат. WhatsApp аркылуу да кайталап жаза аласыз.',
+    modal_wa_btn: 'WhatsApp аркылуу кайталоо',
+    modal_ok: 'Түшүнүктүү',
+    admin_title: 'Сайтты башкаруу панели (Демо)',
+    admin_sub: 'Өзгөртүүлөр браузердин localStorage сакталып, сайтта дароо жаңыланат.',
+    admin_tab_bookings: 'Арыздар',
+    admin_tab_services: 'Кызматтар жана баалар',
+    admin_tab_doctors: 'Дарыгерлер',
+    admin_tab_gallery: 'Галерея',
+    admin_tab_reviews: 'Пикирлер',
+    admin_tab_settings: 'Жөндөөлөр / Бэкап'
+  }
+};
+
+/* --------------------------------------------------------------------------
+   3. STATE MANAGEMENT
+   -------------------------------------------------------------------------- */
+let state = loadState();
+let currentLang = localStorage.getItem(LANG_KEY) || 'ru';
+let activeGalleryFilter = 'all';
+
+function loadState() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed && parsed.services && parsed.doctors) return parsed;
+    }
+  } catch (e) {
+    console.warn('State parse error:', e);
+  }
+  return JSON.parse(JSON.stringify(DEFAULT_DATA));
+}
+
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+function t(key) {
+  return (I18N[currentLang] && I18N[currentLang][key]) || I18N.ru[key] || key;
+}
+
+/* --------------------------------------------------------------------------
+   4. RENDER FUNCTIONS
+   -------------------------------------------------------------------------- */
+function renderAll() {
+  applyTranslations();
+  renderServices();
+  renderDoctors();
+  renderGallery();
+  renderReviews();
+  populateSelects();
+  updateContactInfo();
+}
+
+function applyTranslations() {
+  document.documentElement.lang = currentLang === 'kg' ? 'ky' : 'ru';
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (I18N[currentLang] && I18N[currentLang][key]) {
+      el.textContent = I18N[currentLang][key];
+    }
+  });
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.lang === currentLang);
+  });
+  // Update select options placeholder
+  const docSelect = document.getElementById('bookDoctor');
+  if (docSelect && docSelect.options[0]) {
+    docSelect.options[0].textContent = t('form_doctor_any');
+  }
+}
+
+function renderServices() {
+  const grid = document.getElementById('servicesGrid');
+  if (!grid) return;
+  grid.innerHTML = state.services.map((s, idx) => {
+    const title = currentLang === 'kg' && s.title_kg ? s.title_kg : s.title_ru;
+    const desc = currentLang === 'kg' && s.desc_kg ? s.desc_kg : s.desc_ru;
+    const features = (currentLang === 'kg' && s.features_kg ? s.features_kg : s.features_ru) || [];
+    return `
+      <article class="service-card reveal visible" style="transition-delay:${(idx % 3) * 0.08}s">
+        <div>
+          <div class="service-top">
+            <div class="service-icon">${s.icon || '🦷'}</div>
+            <span class="service-duration">${s.duration || '30–60 мин'}</span>
+          </div>
+          <h3>${title}</h3>
+          <p>${desc}</p>
+          <ul class="service-features">
+            ${features.map(f => `<li>${f}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="service-footer">
+          <div class="service-price">
+            <small>Стоимость</small>
+            <strong>${s.price}</strong>
+          </div>
+          <button class="btn btn-primary btn-sm open-booking-btn" data-service="${s.id}">${t('serv_book_btn')}</button>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+function renderDoctors() {
+  const grid = document.getElementById('doctorsGrid');
+  if (!grid) return;
+  grid.innerHTML = state.doctors.map((d, idx) => {
+    const spec = currentLang === 'kg' && d.spec_kg ? d.spec_kg : d.spec_ru;
+    const edu = currentLang === 'kg' && d.education_kg ? d.education_kg : d.education_ru;
+    return `
+      <article class="doctor-card reveal visible" style="transition-delay:${(idx % 4) * 0.08}s">
+        <div class="doctor-photo">
+          <img src="${d.photo}" alt="${d.name}" loading="lazy">
+          <span class="doctor-exp-badge">${d.exp}</span>
+        </div>
+        <div class="doctor-body">
+          <h3>${d.name}</h3>
+          <div class="doctor-spec">${spec}</div>
+          <p class="doctor-edu">${edu}</p>
+          <div class="doctor-actions">
+            <button class="btn btn-outline btn-sm" onclick="openDoctorModal('${d.id}')">${t('doc_more')}</button>
+            <button class="btn btn-primary btn-sm open-booking-btn" data-doctor="${d.id}">${t('doc_book')}</button>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+function renderGallery() {
+  const grid = document.getElementById('galleryGrid');
+  if (!grid) return;
+  const items = state.gallery.filter(g => activeGalleryFilter === 'all' || g.category === activeGalleryFilter);
+  grid.innerHTML = items.map((g, idx) => {
+    const title = currentLang === 'kg' && g.title_kg ? g.title_kg : g.title_ru;
+    return `
+      <article class="gallery-card reveal visible" style="transition-delay:${(idx % 3) * 0.08}s">
+        <div class="ba-slider" data-id="${g.id}">
+          <div class="ba-after">
+            <img src="${g.after}" alt="${title} — после" loading="lazy">
+          </div>
+          <div class="ba-before">
+            <img src="${g.before}" alt="${title} — до" loading="lazy">
+          </div>
+          <span class="ba-label ba-label-before">До / Мурун</span>
+          <span class="ba-label ba-label-after">После / Кийин</span>
+          <div class="ba-handle">↔</div>
+        </div>
+        <div class="gallery-info">
+          <div>
+            <h4>${title}</h4>
+            <span>${g.period || ''}</span>
+          </div>
+          <button class="zoom-btn" onclick="openLightbox('${g.id}')">${t('gal_zoom')}</button>
+        </div>
+      </article>
+    `;
+  }).join('');
+  initBeforeAfterSliders();
+}
+
+function renderReviews() {
+  const grid = document.getElementById('reviewsGrid');
+  if (!grid) return;
+  grid.innerHTML = state.reviews.map((r, idx) => {
+    const service = currentLang === 'kg' && r.service_kg ? r.service_kg : r.service_ru;
+    const text = currentLang === 'kg' && r.text_kg ? r.text_kg : r.text_ru;
+    const stars = '★'.repeat(r.rating || 5) + '☆'.repeat(5 - (r.rating || 5));
+    return `
+      <article class="review-card reveal visible" style="transition-delay:${(idx % 3) * 0.08}s">
+        <div class="review-top">
+          <span class="review-stars">${stars}</span>
+          <span class="demo-tag">${t('demo_review_badge')}</span>
+        </div>
+        <p class="review-text">«${text}»</p>
+        <div class="review-author">
+          <div class="review-avatar">${(r.name || 'П').charAt(0)}</div>
+          <div>
+            <strong>${r.name}</strong>
+            <span>${service}</span>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+function populateSelects() {
+  const serviceSelect = document.getElementById('bookService');
+  const doctorSelect = document.getElementById('bookDoctor');
+  if (serviceSelect) {
+    const prev = serviceSelect.value;
+    serviceSelect.innerHTML = state.services.map(s => {
+      const title = currentLang === 'kg' && s.title_kg ? s.title_kg : s.title_ru;
+      return `<option value="${s.id}">${title} (${s.price})</option>`;
+    }).join('');
+    if (prev) serviceSelect.value = prev;
+  }
+  if (doctorSelect) {
+    const prev = doctorSelect.value;
+    doctorSelect.innerHTML = `<option value="any">${t('form_doctor_any')}</option>` +
+      state.doctors.map(d => `<option value="${d.id}">${d.name}</option>`).join('');
+    if (prev) doctorSelect.value = prev;
+  }
+}
+
+function updateContactInfo() {
+  const addrEl = document.getElementById('contactAddress');
+  if (addrEl && state.settings && state.settings.address) {
+    addrEl.textContent = state.settings.address;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. BEFORE/AFTER INTERACTIVE SLIDERS
+   -------------------------------------------------------------------------- */
+function initBeforeAfterSliders() {
+  document.querySelectorAll('.ba-slider').forEach(slider => {
+    const before = slider.querySelector('.ba-before');
+    const beforeImg = slider.querySelector('.ba-before img');
+    const handle = slider.querySelector('.ba-handle');
+
+    function syncWidth() {
+      if (beforeImg) {
+        beforeImg.style.width = slider.offsetWidth + 'px';
+      }
+    }
+    syncWidth();
+    window.addEventListener('resize', syncWidth);
+
+    let dragging = false;
+
+    function setPosition(clientX) {
+      const rect = slider.getBoundingClientRect();
+      let percent = ((clientX - rect.left) / rect.width) * 100;
+      percent = Math.max(5, Math.min(95, percent));
+      before.style.width = percent + '%';
+      if (handle) handle.style.left = percent + '%';
+    }
+
+    slider.addEventListener('mousedown', e => { dragging = true; setPosition(e.clientX); });
+    window.addEventListener('mouseup', () => dragging = false);
+    window.addEventListener('mousemove', e => { if (dragging) setPosition(e.clientX); });
+
+    slider.addEventListener('touchstart', e => {
+      dragging = true;
+      if (e.touches[0]) setPosition(e.touches[0].clientX);
+    }, { passive: true });
+    window.addEventListener('touchend', () => dragging = false);
+    window.addEventListener('touchmove', e => {
+      if (dragging && e.touches[0]) setPosition(e.touches[0].clientX);
+    }, { passive: true });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   6. MODALS: LIGHTBOX, DOCTOR DETAIL, BOOKING CONFIRM
+   -------------------------------------------------------------------------- */
+function openModal(id) {
+  const modal = document.getElementById(id);
+  if (!modal) return;
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(modal) {
+  if (!modal) return;
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  if (!document.querySelector('.modal.open')) {
+    document.body.style.overflow = '';
+  }
+}
+
+window.openLightbox = function(galleryId) {
+  const item = state.gallery.find(g => g.id === galleryId);
+  if (!item) return;
+  const title = currentLang === 'kg' && item.title_kg ? item.title_kg : item.title_ru;
+  const body = document.getElementById('lightboxBody');
+  const caption = document.getElementById('lightboxCaption');
+  body.innerHTML = `
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <div style="position:relative">
+        <span class="ba-label ba-label-before">До / Мурун</span>
+        <img src="${item.before}" alt="До">
+      </div>
+      <div style="position:relative">
+        <span class="ba-label ba-label-after">После / Кийин</span>
+        <img src="${item.after}" alt="После">
+      </div>
+    </div>
+  `;
+  caption.textContent = `${title} • ${item.period || ''}`;
+  openModal('lightboxModal');
+};
+
+window.openDoctorModal = function(doctorId) {
+  const doc = state.doctors.find(d => d.id === doctorId);
+  if (!doc) return;
+  const spec = currentLang === 'kg' && doc.spec_kg ? doc.spec_kg : doc.spec_ru;
+  const edu = currentLang === 'kg' && doc.education_kg ? doc.education_kg : doc.education_ru;
+  const body = document.getElementById('doctorModalBody');
+  body.innerHTML = `
+    <div class="doc-modal-grid">
+      <img src="${doc.photo}" alt="${doc.name}">
+      <div class="doc-modal-info">
+        <h3>${doc.name}</h3>
+        <div class="spec">${spec}</div>
+        <p><strong>Стаж:</strong> ${doc.exp} • ${doc.patients || '1000+ пациентов'}</p>
+        <p>${edu}</p>
+        <div style="margin-top:18px">
+          <button class="btn btn-primary open-booking-btn" data-doctor="${doc.id}" onclick="document.getElementById('doctorModal').classList.remove('open')">${t('doc_book')}</button>
+        </div>
+      </div>
+    </div>
+  `;
+  openModal('doctorModal');
+};
+
+/* --------------------------------------------------------------------------
+   7. BOOKING FORM LOGIC
+   -------------------------------------------------------------------------- */
+function setupBookingForm() {
+  const form = document.getElementById('bookingForm');
+  const dateInput = document.getElementById('bookDate');
+  if (dateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+    if (!dateInput.value) dateInput.value = today;
+  }
+
+  if (!form) return;
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const nameInput = document.getElementById('bookName');
+    const phoneInput = document.getElementById('bookPhone');
+    const serviceInput = document.getElementById('bookService');
+    const doctorInput = document.getElementById('bookDoctor');
+    const timeInput = document.getElementById('bookTime');
+    const commentInput = document.getElementById('bookComment');
+
+    let valid = true;
+
+    const nameVal = nameInput.value.trim();
+    if (nameVal.length < 2) {
+      nameInput.closest('.form-group').classList.add('invalid');
+      valid = false;
+    } else {
+      nameInput.closest('.form-group').classList.remove('invalid');
+    }
+
+    const phoneVal = phoneInput.value.trim();
+    if (phoneVal.replace(/\D/g, '').length < 7) {
+      phoneInput.closest('.form-group').classList.add('invalid');
+      valid = false;
+    } else {
+      phoneInput.closest('.form-group').classList.remove('invalid');
+    }
+
+    if (!valid) return;
+
+    const selectedServiceObj = state.services.find(s => s.id === serviceInput.value) || state.services[0];
+    const serviceTitle = currentLang === 'kg' && selectedServiceObj.title_kg ? selectedServiceObj.title_kg : selectedServiceObj.title_ru;
+
+    const selectedDoctorObj = state.doctors.find(d => d.id === doctorInput.value);
+    const doctorName = selectedDoctorObj ? selectedDoctorObj.name : t('form_doctor_any');
+
+    const newBooking = {
+      id: 'B-' + Math.floor(1000 + Math.random() * 9000),
+      name: nameVal,
+      phone: phoneVal,
+      service: serviceTitle,
+      serviceId: serviceInput.value,
+      doctor: doctorName,
+      date: dateInput.value,
+      time: timeInput.value,
+      comment: commentInput.value.trim(),
+      status: 'new',
+      createdAt: new Date().toLocaleString('ru-RU')
+    };
+
+    state.bookings.unshift(newBooking);
+    saveState();
+
+    // Show confirmation modal
+    const details = document.getElementById('confirmDetails');
+    details.innerHTML = `
+      <strong>Номер заявки:</strong> ${newBooking.id}<br>
+      <strong>Пациент:</strong> ${newBooking.name} (${newBooking.phone})<br>
+      <strong>Услуга:</strong> ${newBooking.service}<br>
+      <strong>Врач:</strong> ${newBooking.doctor}<br>
+      <strong>Дата и время:</strong> ${newBooking.date} в ${newBooking.time}
+    `;
+
+    const waText = encodeURIComponent(
+      `Здравствуйте! Я оставил(а) заявку №${newBooking.id} на сайте ALMAZ DENTAL.%0A` +
+      `Имя: ${newBooking.name}%0AУслуга: ${newBooking.service}%0AВрач: ${newBooking.doctor}%0A` +
+      `Дата: ${newBooking.date} в ${newBooking.time}`
+    );
+    const waLink = document.getElementById('confirmWaLink');
+    if (waLink) waLink.href = `https://wa.me/996707433226?text=${waText}`;
+
+    openModal('confirmModal');
+    form.reset();
+    if (dateInput) dateInput.value = new Date().toISOString().split('T')[0];
+    showToast('Заявка создана и сохранена в админ-панели');
+  });
+}
+
+/* Prefill service/doctor on clicking any "Записаться" button */
+document.addEventListener('click', e => {
+  const btn = e.target.closest('.open-booking-btn');
+  if (!btn) return;
+  const serviceId = btn.getAttribute('data-service');
+  const doctorId = btn.getAttribute('data-doctor');
+
+  if (serviceId) {
+    const sel = document.getElementById('bookService');
+    if (sel) sel.value = serviceId;
+  }
+  if (doctorId) {
+    const docSel = document.getElementById('bookDoctor');
+    if (docSel) docSel.value = doctorId;
+  }
+
+  // Close mobile drawer if open
+  closeMobileDrawer();
+
+  // Smooth scroll to booking section
+  const bookingSection = document.getElementById('booking');
+  if (bookingSection) {
+    bookingSection.scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => {
+      const nameInput = document.getElementById('bookName');
+      if (nameInput) nameInput.focus({ preventScroll: true });
+    }, 600);
+  }
+});
+
+/* --------------------------------------------------------------------------
+   8. TOAST NOTIFICATION
+   -------------------------------------------------------------------------- */
+function showToast(message) {
+  const container = document.getElementById('toastContainer');
+  if (!container) return;
+  const toast = document.createElement('div');
+  toast.className = 'toast';
+  toast.textContent = message;
+  container.appendChild(toast);
+  setTimeout(() => {
+    toast.style.opacity = '0';
+    setTimeout(() => toast.remove(), 300);
+  }, 3200);
+}
+
+/* --------------------------------------------------------------------------
+   9. ADMIN PANEL (CRUD + BACKUP)
+   -------------------------------------------------------------------------- */
+let activeAdminTab = 'bookings';
+
+window.openAdminPanel = function() {
+  renderAdminPanel();
+  openModal('adminModal');
+};
+
+function renderAdminPanel() {
+  const body = document.getElementById('adminBody');
+  if (!body) return;
+
+  if (activeAdminTab === 'bookings') {
+    body.innerHTML = `
+      <div class="admin-actions-bar">
+        <span style="font-size:13px;color:#5c727f">Всего заявок: <strong>${state.bookings.length}</strong>. Для боевого режима подключите сервер (см. инструкцию).</span>
+      </div>
+      <table class="admin-table">
+        <thead>
+          <tr><th>ID</th><th>Пациент</th><th>Услуга / Врач</th><th>Дата</th><th>Статус</th><th></th></tr>
+        </thead>
+        <tbody>
+          ${state.bookings.map(b => `
+            <tr>
+              <td><strong>${b.id}</strong></td>
+              <td>${b.name}<br><small style="color:#5c727f">${b.phone}</small></td>
+              <td>${b.service}<br><small style="color:#5c727f">${b.doctor}</small></td>
+              <td>${b.date}<br><small>${b.time}</small></td>
+              <td><span class="status-pill ${b.status === 'done' ? 'status-done' : 'status-new'}">${b.status === 'done' ? 'Завершена' : 'Новая'}</span></td>
+              <td>
+                <button class="btn btn-outline btn-sm" onclick="toggleBookingStatus('${b.id}')">${b.status === 'done' ? 'Открыть' : 'Готово'}</button>
+                <button class="btn btn-danger btn-sm" onclick="deleteBooking('${b.id}')">✕</button>
+              </td>
+            </tr>
+          `).join('') || '<tr><td colspan="6">Заявок пока нет</td></tr>'}
+        </tbody>
+      </table>
+    `;
+  } else if (activeAdminTab === 'services') {
+    body.innerHTML = `
+      <div class="admin-form-grid">
+        <input id="asTitle" placeholder="Название услуги (RU)">
+        <input id="asPrice" placeholder="Цена (например: от 15 000 сом)">
+        <input id="asDuration" placeholder="Длительность (40 мин)">
+        <input id="asIcon" placeholder="Иконка (эмодзи)">
+        <textarea id="asDesc" class="full" placeholder="Описание услуги"></textarea>
+        <button class="btn btn-primary btn-sm" onclick="addService()">+ Добавить услугу</button>
+      </div>
+      <table class="admin-table">
+        <thead><tr><th>Название</th><th>Цена</th><th>Описание</th><th></th></tr></thead>
+        <tbody>
+          ${state.services.map(s => `
+            <tr>
+              <td><strong>${s.icon} ${s.title_ru}</strong></td>
+              <td><input type="text" value="${s.price}" onchange="updateServicePrice('${s.id}', this.value)" style="width:130px;padding:5px;border:1px solid #ccc;border-radius:6px"></td>
+              <td><small>${s.desc_ru.slice(0, 70)}...</small></td>
+              <td><button class="btn btn-danger btn-sm" onclick="deleteService('${s.id}')">Удалить</button></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+  } else if (activeAdminTab === 'doctors') {
+    body.innerHTML = `
+      <div class="admin-form-grid">
+        <input id="adName" placeholder="ФИО врача">
+        <input id="adSpec" placeholder="Специализация">
+        <input id="adExp" placeholder="Стаж (например: 8 лет)">
+        <input id="adPhoto" placeholder="URL фото">
+        <textarea id="adEdu" class="full" placeholder="Образование и регалии"></textarea>
+        <button class="btn btn-primary btn-sm" onclick="addDoctor()">+ Добавить врача</button>
+      </div>
+      <table class="admin-table">
+        <thead><tr><th>Врач</th><th>Специализация</th><th>Стаж</th><th></th></tr></thead>
+        <tbody>
+          ${state.doctors.map(d => `
+            <tr>
+              <td><strong>${d.name}</strong></td>
+              <td>${d.spec_ru}</td>
+              <td>${d.exp}</td>
+              <td><button class="btn btn-danger btn-sm" onclick="deleteDoctor('${d.id}')">Удалить</button></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+  } else if (activeAdminTab === 'gallery') {
+    body.innerHTML = `
+      <div class="admin-form-grid">
+        <input id="agTitle" placeholder="Название кейса">
+        <select id="agCat">
+          <option value="braces">Брекеты и прикус</option>
+          <option value="implant">Имплантация</option>
+          <option value="esthetic">Эстетика и отбеливание</option>
+        </select>
+        <input id="agBefore" placeholder="URL фото ДО">
+        <input id="agAfter" placeholder="URL фото ПОСЛЕ">
+        <input id="agPeriod" class="full" placeholder="Срок лечения (например: 14 месяцев)">
+        <button class="btn btn-primary btn-sm" onclick="addGallery()">+ Добавить работу</button>
+      </div>
+      <table class="admin-table">
+        <thead><tr><th>Кейс</th><th>Категория</th><th>Срок</th><th></th></tr></thead>
+        <tbody>
+          ${state.gallery.map(g => `
+            <tr>
+              <td><strong>${g.title_ru}</strong></td>
+              <td>${g.category}</td>
+              <td>${g.period}</td>
+              <td><button class="btn btn-danger btn-sm" onclick="deleteGallery('${g.id}')">Удалить</button></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+  } else if (activeAdminTab === 'reviews') {
+    body.innerHTML = `
+      <div class="admin-form-grid">
+        <input id="arName" placeholder="Имя пациента">
+        <input id="arService" placeholder="Услуга">
+        <textarea id="arText" class="full" placeholder="Текст отзыва"></textarea>
+        <button class="btn btn-primary btn-sm" onclick="addReview()">+ Добавить отзыв</button>
+      </div>
+      <table class="admin-table">
+        <thead><tr><th>Пациент</th><th>Услуга</th><th>Текст</th><th></th></tr></thead>
+        <tbody>
+          ${state.reviews.map(r => `
+            <tr>
+              <td><strong>${r.name}</strong></td>
+              <td>${r.service_ru}</td>
+              <td><small>${r.text_ru.slice(0, 70)}...</small></td>
+              <td><button class="btn btn-danger btn-sm" onclick="deleteReview('${r.id}')">Удалить</button></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+  } else if (activeAdminTab === 'settings') {
+    body.innerHTML = `
+      <div class="admin-form-grid">
+        <input id="setPhone" value="${state.settings.phone}" placeholder="Телефон">
+        <input id="setWa" value="${state.settings.whatsapp}" placeholder="WhatsApp номер">
+        <input id="setInsta" value="${state.settings.instagram}" placeholder="Instagram">
+        <input id="setAddress" class="full" value="${state.settings.address}" placeholder="Адрес">
+        <button class="btn btn-primary btn-sm" onclick="saveSettings()">Сохранить настройки</button>
+      </div>
+      <div class="admin-actions-bar" style="margin-top:20px">
+        <button class="btn btn-outline btn-sm" onclick="exportJSON()">Скачать бэкап JSON</button>
+        <button class="btn btn-danger btn-sm" onclick="resetDemoData()">Сбросить к демо-данным</button>
+      </div>
+    `;
+  }
+}
+
+/* Admin CRUD helpers exposed to window */
+window.toggleBookingStatus = id => {
+  const b = state.bookings.find(x => x.id === id);
+  if (b) { b.status = b.status === 'done' ? 'new' : 'done'; saveState(); renderAdminPanel(); }
+};
+window.deleteBooking = id => {
+  state.bookings = state.bookings.filter(x => x.id !== id);
+  saveState(); renderAdminPanel(); showToast('Заявка удалена');
+};
+window.updateServicePrice = (id, val) => {
+  const s = state.services.find(x => x.id === id);
+  if (s) { s.price = val; saveState(); renderServices(); showToast('Цена обновлена'); }
+};
+window.addService = () => {
+  const title = document.getElementById('asTitle').value.trim();
+  const price = document.getElementById('asPrice').value.trim();
+  if (!title || !price) return showToast('Заполните название и цену');
+  state.services.push({
+    id: 's_' + Date.now(),
+    icon: document.getElementById('asIcon').value.trim() || '🦷',
+    category: 'therapy',
+    duration: document.getElementById('asDuration').value.trim() || '30–60 мин',
+    price,
+    title_ru: title,
+    title_kg: title,
+    desc_ru: document.getElementById('asDesc').value.trim() || 'Современное стоматологическое лечение.',
+    desc_kg: document.getElementById('asDesc').value.trim() || 'Заманбап стоматологиялык дарылоо.',
+    features_ru: ['Высокое качество', 'Гарантия клиники'],
+    features_kg: ['Жогорку сапат', 'Клиника кепилдиги']
+  });
+  saveState(); renderServices(); populateSelects(); renderAdminPanel(); showToast('Услуга добавлена');
+};
+window.deleteService = id => {
+  state.services = state.services.filter(x => x.id !== id);
+  saveState(); renderServices(); populateSelects(); renderAdminPanel(); showToast('Услуга удалена');
+};
+window.addDoctor = () => {
+  const name = document.getElementById('adName').value.trim();
+  const spec = document.getElementById('adSpec').value.trim();
+  if (!name || !spec) return showToast('Заполните имя и специализацию');
+  state.doctors.push({
+    id: 'd_' + Date.now(),
+    name,
+    spec_ru: spec,
+    spec_kg: spec,
+    exp: document.getElementById('adExp').value.trim() || '5 лет стажа',
+    education_ru: document.getElementById('adEdu').value.trim() || 'Профильное медицинское образование.',
+    education_kg: document.getElementById('adEdu').value.trim() || 'Профилдик медициналык билим.',
+    photo: document.getElementById('adPhoto').value.trim() || 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80',
+    patients: '1000+ пациентов'
+  });
+  saveState(); renderDoctors(); populateSelects(); renderAdminPanel(); showToast('Врач добавлен');
+};
+window.deleteDoctor = id => {
+  state.doctors = state.doctors.filter(x => x.id !== id);
+  saveState(); renderDoctors(); populateSelects(); renderAdminPanel(); showToast('Врач удален');
+};
+window.addGallery = () => {
+  const title = document.getElementById('agTitle').value.trim();
+  if (!title) return showToast('Укажите название кейса');
+  state.gallery.unshift({
+    id: 'g_' + Date.now(),
+    category: document.getElementById('agCat').value,
+    title_ru: title,
+    title_kg: title,
+    period: document.getElementById('agPeriod').value.trim() || '12 месяцев',
+    before: document.getElementById('agBefore').value.trim() || 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80',
+    after: document.getElementById('agAfter').value.trim() || 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80'
+  });
+  saveState(); renderGallery(); renderAdminPanel(); showToast('Работа добавлена в галерею');
+};
+window.deleteGallery = id => {
+  state.gallery = state.gallery.filter(x => x.id !== id);
+  saveState(); renderGallery(); renderAdminPanel(); showToast('Кейс удален');
+};
+window.addReview = () => {
+  const name = document.getElementById('arName').value.trim();
+  const text = document.getElementById('arText').value.trim();
+  if (!name || !text) return showToast('Заполните имя и текст отзыва');
+  state.reviews.unshift({
+    id: 'r_' + Date.now(),
+    name,
+    service_ru: document.getElementById('arService').value.trim() || 'Консультация',
+    service_kg: document.getElementById('arService').value.trim() || 'Консультация',
+    rating: 5,
+    text_ru: text,
+    text_kg: text
+  });
+  saveState(); renderReviews(); renderAdminPanel(); showToast('Отзыв добавлен');
+};
+window.deleteReview = id => {
+  state.reviews = state.reviews.filter(x => x.id !== id);
+  saveState(); renderReviews(); renderAdminPanel(); showToast('Отзыв удален');
+};
+window.saveSettings = () => {
+  state.settings.phone = document.getElementById('setPhone').value.trim();
+  state.settings.whatsapp = document.getElementById('setWa').value.trim();
+  state.settings.instagram = document.getElementById('setInsta').value.trim();
+  state.settings.address = document.getElementById('setAddress').value.trim();
+  saveState(); updateContactInfo(); showToast('Настройки сохранены');
+};
+window.exportJSON = () => {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'almaz_dental_backup.json';
+  a.click();
+  URL.revokeObjectURL(url);
+};
+window.resetDemoData = () => {
+  if (confirm('Сбросить все изменения и вернуть демо-данные?')) {
+    state = JSON.parse(JSON.stringify(DEFAULT_DATA));
+    saveState();
+    renderAll();
+    renderAdminPanel();
+    showToast('Демо-данные восстановлены');
+  }
+};
+
+/* --------------------------------------------------------------------------
+   10. UI INTERACTIONS, SCROLL & INIT
+   -------------------------------------------------------------------------- */
+function openMobileDrawer() {
+  document.getElementById('mobileDrawer').classList.add('open');
+  document.getElementById('mobileOverlay').classList.add('active');
+}
+function closeMobileDrawer() {
+  document.getElementById('mobileDrawer').classList.remove('open');
+  document.getElementById('mobileOverlay').classList.remove('active');
+}
+
+function initAnimationsAndCounters() {
+  // Scroll reveal
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Counter animation
+  const counterObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = parseInt(el.getAttribute('data-count'), 10);
+      if (!target) return;
+      let start = 0;
+      const duration = 1400;
+      const startTime = performance.now();
+
+      function step(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.floor(eased * target).toLocaleString('ru-RU');
+        if (progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      counterObserver.unobserve(el);
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+}
+
+function initEventListeners() {
+  // Header scroll effect
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Mobile drawer
+  document.getElementById('burger').addEventListener('click', openMobileDrawer);
+  document.getElementById('drawerClose').addEventListener('click', closeMobileDrawer);
+  document.getElementById('mobileOverlay').addEventListener('click', closeMobileDrawer);
+  document.querySelectorAll('.drawer-link').forEach(link => {
+    link.addEventListener('click', closeMobileDrawer);
+  });
+
+  // Language switcher
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentLang = btn.dataset.lang;
+      localStorage.setItem(LANG_KEY, currentLang);
+      renderAll();
+    });
+  });
+
+  // Gallery filters
+  document.querySelectorAll('#galleryFilters .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#galleryFilters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeGalleryFilter = btn.dataset.filter;
+      renderGallery();
+    });
+  });
+
+  // Admin panel open & tabs
+  const openAdminBtn = document.getElementById('openAdminBtn');
+  if (openAdminBtn) openAdminBtn.addEventListener('click', window.openAdminPanel);
+
+  document.querySelectorAll('.admin-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      activeAdminTab = tab.dataset.tab;
+      renderAdminPanel();
+    });
+  });
+
+  // Modal close handlers
+  document.querySelectorAll('[data-close-modal]').forEach(el => {
+    el.addEventListener('click', () => {
+      const modal = el.closest('.modal');
+      closeModal(modal);
+    });
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal.open').forEach(closeModal);
+      closeMobileDrawer();
+    }
+  });
+
+  // Active nav link highlight on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 120;
+      if (window.scrollY >= top) current = sec.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  });
+}
+
+// Initialization
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('year').textContent = new Date().getFullYear();
+  renderAll();
+  setupBookingForm();
+  initAnimationsAndCounters();
+  initEventListeners();
+});
+  </script>
+  <script>document.addEventListener('DOMContentLoaded', function(){ if (typeof renderAdminPanel === 'function') renderAdminPanel(); });</script>
+</body>
+</html>
