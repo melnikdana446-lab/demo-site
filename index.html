@@ -1813,15 +1813,102 @@ section { width: 100%; }
 .lang-switch { flex:0 0 auto; white-space:nowrap; }
 .lang-btn { min-width:34px; padding:6px 8px; }
 @media (max-width:1200px) { .nav { display:none; } .burger { display:flex; } .header-inner { justify-content:space-between; } }
-@media (max-width:520px) {
-  .header-inner { gap:8px; }
-  .logo { gap:8px; }
-  .logo-mark { width:36px; height:36px; }
-  .logo-title { font-size:15px; }
-  .logo-sub { font-size:9px; }
-  .header-actions { gap:6px; }
-  .header-actions > .open-booking-btn { display:none; }
+@media (max-width:760px) {
+  /* Keep the brand and controls in separate, non-overlapping flex areas. */
+  .header-inner { gap:10px; }
+  .logo { flex:1 1 auto; min-width:0; gap:8px; }
+  .logo-text { min-width:0; }
+  .logo-title { font-size:clamp(14px, 2.8vw, 18px); white-space:nowrap; }
+  .logo-sub { font-size:clamp(8px, 1.8vw, 10px); }
+  .header-actions { flex:0 0 auto; gap:7px; }
+  .header-actions > .open-booking-btn { display:none !important; }
+  .lang-switch { flex:0 0 auto; }
   .lang-btn { min-width:30px; padding:6px 6px; font-size:10px; }
+  .burger { flex:0 0 46px; width:46px; min-width:46px; }
+}
+@media (max-width:380px) {
+  .header-inner { gap:6px; }
+  .logo { gap:6px; }
+  .logo-mark { width:32px; height:32px; }
+  .logo-title { font-size:13px; }
+  .logo-sub { font-size:8px; }
+  .lang-btn { min-width:27px; padding:5px 4px; }
+  .burger { flex-basis:40px; width:40px; min-width:40px; }
+}
+
+/* Final mobile header fix: reserve independent space for the logo, languages and menu. */
+@media (max-width: 760px) {
+  .header-inner {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 8px !important;
+    min-height: 76px !important;
+    height: auto !important;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .header-inner > .logo {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    gap: 8px !important;
+    overflow: hidden;
+  }
+  .header-inner > .logo .logo-mark {
+    flex: 0 0 36px !important;
+    width: 36px !important;
+    height: 36px !important;
+  }
+  .header-inner > .logo .logo-text {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  .header-inner > .logo .logo-title {
+    display: block;
+    font-size: clamp(12px, 3.5vw, 16px) !important;
+    line-height: 1.1;
+    white-space: nowrap !important;
+    letter-spacing: 0 !important;
+  }
+  .header-inner > .logo .logo-sub {
+    font-size: clamp(8px, 2.1vw, 10px) !important;
+    line-height: 1.2;
+    white-space: normal;
+  }
+  .header-inner .header-actions {
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    gap: 6px !important;
+  }
+  .header-inner .header-actions > .open-booking-btn {
+    display: none !important;
+  }
+  .header-inner .lang-switch {
+    flex: 0 0 auto !important;
+    padding: 2px !important;
+  }
+  .header-inner .lang-btn {
+    min-width: 27px !important;
+    padding: 6px 5px !important;
+    font-size: 10px !important;
+  }
+  .header-inner .burger {
+    display: flex !important;
+    flex: 0 0 40px !important;
+    width: 40px !important;
+    min-width: 40px !important;
+    height: 44px !important;
+  }
+}
+@media (max-width: 360px) {
+  .header-inner { gap: 5px !important; }
+  .header-inner > .logo { gap: 5px !important; }
+  .header-inner > .logo .logo-mark { flex-basis: 32px !important; width: 32px !important; height: 32px !important; }
+  .header-inner > .logo .logo-title { font-size: 12px !important; }
+  .header-inner .header-actions { gap: 4px !important; }
+  .header-inner .lang-btn { min-width: 24px !important; padding-inline: 4px !important; }
+  .header-inner .burger { flex-basis: 36px !important; width: 36px !important; min-width: 36px !important; }
 }
 
   </style>
