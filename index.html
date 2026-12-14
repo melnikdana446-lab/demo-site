@@ -1803,6 +1803,27 @@ section { width: 100%; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
+
+/* Header and language selector layout fix */
+.header-inner { display:flex; flex-wrap:nowrap; min-width:0; }
+.logo { flex:0 0 auto; min-width:max-content; }
+.logo-title { white-space:nowrap; }
+.nav { flex:1 1 auto; justify-content:center; min-width:0; gap:clamp(10px,1.5vw,22px); }
+.header-actions { flex:0 0 auto; min-width:max-content; gap:10px; }
+.lang-switch { flex:0 0 auto; white-space:nowrap; }
+.lang-btn { min-width:34px; padding:6px 8px; }
+@media (max-width:1200px) { .nav { display:none; } .burger { display:flex; } .header-inner { justify-content:space-between; } }
+@media (max-width:520px) {
+  .header-inner { gap:8px; }
+  .logo { gap:8px; }
+  .logo-mark { width:36px; height:36px; }
+  .logo-title { font-size:15px; }
+  .logo-sub { font-size:9px; }
+  .header-actions { gap:6px; }
+  .header-actions > .open-booking-btn { display:none; }
+  .lang-btn { min-width:30px; padding:6px 6px; font-size:10px; }
+}
+
   </style>
 
   <!-- Schema.org JSON-LD -->
@@ -1878,7 +1899,6 @@ section { width: 100%; }
         <a href="#home" class="nav-link active" data-i18n="nav_home">Главная</a>
         <a href="#services" class="nav-link" data-i18n="nav_services">Услуги</a>
         <a href="#doctors" class="nav-link" data-i18n="nav_doctors">Специалисты</a>
-        <a href="#gallery" class="nav-link" data-i18n="nav_gallery">До / После</a>
         <a href="#reviews" class="nav-link" data-i18n="nav_reviews">Отзывы</a>
         <a href="#contacts" class="nav-link" data-i18n="nav_contacts">Контакты</a>
       </nav>
@@ -1887,6 +1907,7 @@ section { width: 100%; }
         <div class="lang-switch" role="group" aria-label="Language">
           <button class="lang-btn active" data-lang="ru">RU</button>
           <button class="lang-btn" data-lang="kg">KG</button>
+          <button class="lang-btn" data-lang="en">EN</button>
         </div>
         <button class="btn btn-primary btn-sm open-booking-btn" data-i18n="btn_book">Записаться</button>
         <button class="burger" id="burger" aria-label="Меню">
@@ -1907,7 +1928,6 @@ section { width: 100%; }
       <a href="#home" class="drawer-link" data-i18n="nav_home">Главная</a>
       <a href="#services" class="drawer-link" data-i18n="nav_services">Услуги</a>
       <a href="#doctors" class="drawer-link" data-i18n="nav_doctors">Специалисты</a>
-      <a href="#gallery" class="drawer-link" data-i18n="nav_gallery">До / После</a>
       <a href="#promos" class="drawer-link" data-i18n="nav_promos">Акции</a>
       <a href="#reviews" class="drawer-link" data-i18n="nav_reviews">Отзывы</a>
       <a href="#booking" class="drawer-link" data-i18n="nav_booking">Онлайн-запись</a>
@@ -2133,28 +2153,6 @@ section { width: 100%; }
       </div>
     </section>
 
-    <!-- GALLERY BEFORE / AFTER -->
-    <section class="section gallery-section" id="gallery">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag" data-i18n="gal_tag">Результаты работ</span>
-          <h2 class="section-title" data-i18n="gal_title">Галерея: До и После</h2>
-          <p class="section-subtitle" data-i18n="gal_subtitle">Потяните ползунок, чтобы сравнить результат, или нажмите на карточку для увеличения.</p>
-        </div>
-
-        <div class="gallery-filters reveal" id="galleryFilters">
-          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Все работы</button>
-          <button class="filter-btn" data-filter="braces" data-i18n="filter_braces">Брекеты и прикус</button>
-          <button class="filter-btn" data-filter="implant" data-i18n="filter_implant">Имплантация</button>
-          <button class="filter-btn" data-filter="esthetic" data-i18n="filter_esthetic">Эстетика и отбеливание</button>
-        </div>
-
-        <div class="gallery-grid" id="galleryGrid">
-          <!-- Rendered by JS -->
-        </div>
-      </div>
-    </section>
-
     <!-- REVIEWS -->
     <section class="section reviews-section" id="reviews">
       <div class="container">
@@ -2352,7 +2350,6 @@ section { width: 100%; }
         <h4 data-i18n="footer_nav">Навигация</h4>
         <a href="#services" data-i18n="nav_services">Услуги</a>
         <a href="#doctors" data-i18n="nav_doctors">Специалисты</a>
-        <a href="#gallery" data-i18n="nav_gallery">До / После</a>
         <a href="#reviews" data-i18n="nav_reviews">Отзывы</a>
       </div>
       <div class="footer-links">
@@ -2906,6 +2903,42 @@ const I18N = {
     admin_tab_gallery: 'Галерея',
     admin_tab_reviews: 'Пикирлер',
     admin_tab_settings: 'Жөндөөлөр / Бэкап'
+  },
+  en: {
+    topbar_status: 'Now welcoming patients in Bishkek • Appointments are open',
+    logo_sub: 'Dentistry & Orthodontics',
+    nav_home: 'Home', nav_services: 'Services', nav_doctors: 'Our Team', nav_gallery: 'Gallery',
+    nav_promos: 'Special Offers', nav_reviews: 'Reviews', nav_booking: 'Online Booking', nav_contacts: 'Contacts',
+    btn_book: 'Book an Appointment', hero_badge: 'Orthodontist with 8+ years of experience • 8,000+ patients',
+    hero_title_1: 'A healthy, confident smile', hero_title_2: 'without compromise',
+    hero_desc: 'Modern dentistry in Bishkek. Orthodontics, digital diagnostics, implants and comfortable dental care. An individual treatment plan for every patient.',
+    hero_cta_primary: 'Book a Consultation', hero_cta_secondary: 'Meet Our Specialists',
+    hero_trust_text: 'Trusted by patients in Bishkek and across the region',
+    fc1_title: '8+ years of practice', fc1_sub: 'Orthodontist Almaz', fc2_title: 'Strict sterilization', fc2_sub: 'European protocols',
+    stat_1: 'Years of orthodontic experience', stat_2: 'Patients treated', stat_3: 'Treatment areas', stat_4: 'Would recommend us',
+    adv_tag: 'Why choose us', adv_title: 'Modern standards of dentistry',
+    adv_subtitle: 'Modern technology, evidence-based care and personal attention to every patient.',
+    adv_1_title: 'Reliable braces and orthodontic care', adv_1_desc: 'Certified braces and aligners. Modern diagnostics for treatment planning.',
+    adv_1_hl: '8+ years of specialist experience',
+    cont_tag: 'Contacts', cont_title: 'Find us in Bishkek', cont_address_label: 'Clinic address',
+    cont_phone_label: 'Phone and WhatsApp', cont_hours_label: 'Opening hours',
+    cont_hours_val: 'Mon–Sat: 09:00–19:00 • Sun: by appointment',
+    btn_route_google: 'Directions in Google Maps', btn_route_2gis: 'Open in 2GIS',
+    footer_desc: 'Modern dentistry and orthodontics in Bishkek. Healthy smiles for the whole family.',
+    footer_nav: 'Navigation', footer_contacts: 'Contacts', footer_demo: 'Demo access',
+    footer_demo_desc: 'Content management panel (browser demo mode)', btn_admin: 'Open Admin Panel',
+    footer_rights: 'Demonstration website for presentation purposes.',
+    modal_conf_title: 'Your request has been sent!',
+    modal_conf_note: 'Our administrator will contact you soon. You can also confirm your appointment via WhatsApp.',
+    modal_wa_btn: 'Continue in WhatsApp', modal_ok: 'Got it',
+    admin_title: 'Website Admin Panel (Demo)', admin_sub: 'Changes are saved in this browser and update the site immediately.',
+    admin_tab_bookings: 'Bookings', admin_tab_services: 'Services & Prices', admin_tab_doctors: 'Doctors',
+    admin_tab_gallery: 'Gallery', admin_tab_reviews: 'Reviews', admin_tab_settings: 'Settings / Backup',
+    rev_tag: 'Patient feedback', rev_title: 'Reviews about ALMAZ DENTAL',
+    rev_subtitle: 'Sample reviews are shown here to demonstrate the website interface.',
+    rev_based_on: 'Based on visits and patient feedback',
+    form_doctor_any: 'Any available specialist', err_name: 'Please enter a name (at least 2 characters)',
+    err_phone: 'Please enter a valid phone number'
   }
 };
 
@@ -2913,7 +2946,7 @@ const I18N = {
    3. STATE MANAGEMENT
    -------------------------------------------------------------------------- */
 let state = loadState();
-let currentLang = localStorage.getItem(LANG_KEY) || 'ru';
+let currentLang = ['ru','kg','en'].includes(localStorage.getItem(LANG_KEY)) ? localStorage.getItem(LANG_KEY) : 'ru';
 let activeGalleryFilter = 'all';
 
 function loadState() {
@@ -2951,7 +2984,7 @@ function renderAll() {
 }
 
 function applyTranslations() {
-  document.documentElement.lang = currentLang === 'kg' ? 'ky' : 'ru';
+  document.documentElement.lang = currentLang === 'kg' ? 'ky' : currentLang === 'en' ? 'en' : 'ru';
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     if (I18N[currentLang] && I18N[currentLang][key]) {
